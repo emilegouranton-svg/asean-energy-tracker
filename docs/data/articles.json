@@ -1,5 +1,38 @@
 [
   {
+    "id": "0a1d88069974c2e0",
+    "title": "A breakthrough in converting wind into electricity. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtVzFlYTZIODFUc1cwcC1kYWx4MEtMTEFhblZ2ZThycmRiOEt3TjZsUWJiS0VUb1hTamsxTjVNSTMtYV9Jem5SbkMtN0hZRnVHbkNPaTk5VkZOcllHbEh1Y2ZfMG1lZjA?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-04T11:27:44+00:00",
+    "fetched_at": "2026-12-04T11:29:01.454268+00:00",
+    "country": "VN",
+    "topic": "Offshore Wind",
+    "query_label": "Vietnam offshore wind"
+  },
+  {
+    "id": "b8f9e685d9a3b200",
+    "title": "Unveils Updated ASEAN Power Grid Project Profile and Other Regional Milestones to Strengthen Regional Power Connectivity - ASEAN Centre for Energy (ACE) - ASEAN Centre for Energy",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTTd5aTNLbUZhc0ZZVDVxODM2R0lOUnEyVU0xajNKMDJFcDhnZGVlVkFKWXptOF9FVXR6YS1nTWliYV9IcEZTTXRGZ1VhZkFoY05yWFlreGU4RTlOcWloaUw2c2x2Zk9XaTc3MG1UTWVQdVhoejRiTFFuOGtWbVZwTmpHWXl0cjE0cTRGYmZYbzVoRkZXTjVCSzhqVUdhREduZVZBNGhXS0RweUtCeUN6bTBSdVEwLUpvLXdhb1NVWUxvR3gxYnAxS0p1X0hpOVpOaWtMVl84ZVl2SkN5WVk1aDQxSU0yb2h0RW5DYWFRRWhkdnJlam9ZYWJ2VlloVm55azdXbWVFYlYzY29rWG5B?oc=5",
+    "source": "ASEAN Centre for Energy",
+    "published": "2026-12-04T05:17:47+00:00",
+    "fetched_at": "2026-12-04T11:29:52.668943+00:00",
+    "country": "ASEAN",
+    "topic": "Policy",
+    "query_label": "ASEAN Centre for Energy report"
+  },
+  {
+    "id": "92a070dd9a24b9db",
+    "title": "PTV. . #PTVNewsTonight | BOC exceeds November collection target with over P84.8B in revenue - Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2IzaG1GbjRTMVlMMEd6Q2trM1B2Sm4xUUxSdkJDa00xbV9KdEFva1JhMktIWHVGSDZ6REJwRjNCQWZLcUQ1dUowWG15bjl3MWR5WlZSTS1RdlJXMlBtOXBzeC11emhrRWhjaXdIbmVqVFVVZjg3Y0FGWi1OSjAwa19SeEFJSUFPNnJ1R3g5RENtREdLRWxRZEpDVDA2bnNwTE4talJhN2hjdkNSUVl4R004aVF2d0hiUkRpVGx5c0VSWHdVWGxSYnFTV3Bua2VESWc?oc=5",
+    "source": "Facebook",
+    "published": "2026-12-03T15:09:29+00:00",
+    "fetched_at": "2026-12-04T11:29:22.606189+00:00",
+    "country": "PH",
+    "topic": "Policy",
+    "query_label": "Philippines energy policy decision"
+  },
+  {
     "id": "d5e8b492360feeb7",
     "title": "Malaysian OGSE firms secure four Turkmenistan deals, eye new energy markets - The Malaysian Reserve",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeE81YmFTM1RFekRWZlBnNmtBRWJMMzNfVlZTczdTb0JGSkFEMlZHU1l4ZVBVR1R5RmdSNzFKbHBKSDluWXR4aWphckw5R0VRd0owZXdleGw5S3RxckI0eE5XX1hmbVJGUEVjVHVrSjJjSWdLcTZNUDFady1uVmtKcmt6Vlltd0JmQWZXN0pFcWczRzdqaWlvNUJ2UGFvZ1h0WTlacThIdGV2eGplU0FPUXNjNHEwRE9zLXc?oc=5",
@@ -9,6 +42,17 @@
     "country": "MY",
     "topic": "Policy",
     "query_label": "Malaysia NETR roadmap"
+  },
+  {
+    "id": "eeeb8829a6d27a51",
+    "title": "GWEC presses DOE to hold 3.3-GW offshore wind auction in January - Power Philippines",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXV2N0p6ZTFTeVNJSmpvY3ZUUFBSeTc4VU5rTkpsUnc4VmtYRGJCYVFNZXJHeEZiYjBGb01zcXRTNGR0NHYzWUZhd082Ynp0cExoNmVfRi1LNkVad01waFlMdVY4ci1QVzVJa3h1QmdtbVh5OEMxbzBKSEwyRjV2ekRCVVJsYW1sUmYyQVNibnM1MXlWTE1EQVVB?oc=5",
+    "source": "Power Philippines",
+    "published": "2026-12-03T09:07:34+00:00",
+    "fetched_at": "2026-12-04T11:29:18.523749+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
   },
   {
     "id": "54ccac262dae01c0",
@@ -116,6 +160,28 @@
     "source": "SolarQuarter",
     "published": "2026-12-02T10:35:45+00:00",
     "fetched_at": "2026-12-02T18:05:01.281134+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "6da0831bf98f0283",
+    "title": "Global wind group pushes for on-time energy auction after port groundbreaking - ABS-CBN",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVEyYmxLbVB1SUh2UTRKR1B4UHpIcmIzWEFsZldCSVh6UXV4M0FkWGEzMjE4Nk5kM2JxRUJydGZ2YnRTM3RyVm4zNU9PcHFqZkkwQnFWZTlJS3VVcHBSWm9kQWlab1RYUkF1Wms2ZW9yWE9icnZYamJUclA0S19FTlRpNmJFYkx1dFZzTWcxNHFGUko3dVhYUlR0YUNJUTZoZHJNVHZjb19Ic0t1ZUhFN1NrdlJocXI0RGVqV1d5OFIxQ1RJVU5OdEx3?oc=5",
+    "source": "ABS-CBN",
+    "published": "2026-12-02T10:16:34+00:00",
+    "fetched_at": "2026-12-04T11:29:18.523663+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "0526a73c2daae019",
+    "title": "Spearheaded by the Department of Energy (DOE) and the Philippine Ports Authority, the dedicated port resolves a major supply chain bottleneck for wind turbine assembly and installation. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmdfQ3pwV01hNVVjYzdzdkR2SHJnaWQ0OG12bTRFM2pHNHNyNWlDZ0ZBMTlrTEd6cVE3MjYzUy1nY0NjNXFYQ29ibGZWZV9oYVNtMzZQa0p5eHpEOXVuTnJvT1QyeEViWDZ1NVZZX01ldWIydmllSmNqSmo5Z3ByUU9NcU4tXy02VFFvaHNMT3VNNHpkcldMUzhONldtOVQ1MWR0aG1ZcTBnTUF1dDZOV3hhX3VJNmdxejFOR2J1eWF0VE9Wc1RkV0xfS1JnaU91blVXWDdnemc?oc=5",
+    "source": "Facebook",
+    "published": "2026-12-02T07:48:03+00:00",
+    "fetched_at": "2026-12-04T11:29:18.522842+00:00",
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
@@ -275,6 +341,17 @@
     "query_label": "Philippines energy policy decision"
   },
   {
+    "id": "0e801427ebd31346",
+    "title": "UK Energy Act 2023: Environmental commitments for offshore wind | Indonesia | Global law firm - Norton Rose Fulbright",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTmRkVWdiTmFjS2tFamtjNk1BY2dDZWtHSWdQTnVWVHZKcS1nZmRac1pNc1QycUxpS2RxOHdES0xWTkFGeWpMektMbFBoUVgyWllNTDFTWXRyZWxUbkFhUWtUMFBDTkh1dFFsWkhsOFVwSFJDaHBPaGhVSjNPSWR0MjdicHNSdGpPNTNyT3p4UEp3enVMNUlvbUtoUlp0aW9QMVFvMFJ4b2I1bEotODFLdzFtblplbkhOWEpYR05mRG4xVWZDYkxNNmduZkYxVXc?oc=5",
+    "source": "Norton Rose Fulbright",
+    "published": "2026-12-01T03:26:56+00:00",
+    "fetched_at": "2026-12-04T11:29:27.771758+00:00",
+    "country": "ID",
+    "topic": "Offshore Wind",
+    "query_label": "Indonesia offshore wind"
+  },
+  {
     "id": "f552bbf3fa87a6e9",
     "title": "Philippines breaks ground on $35.55m offshore wind port - Asian Power",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXBfbVlDbThueWtBcDZmN2Uwdmx1QVpnS2xnX1hLUDNqTlRnT3YyVnM3c3ZoTHI4Uk5JZWEzTkJ2RkM0VkVzTmNHZ0hDV2NBTEJXLW5BTG0zbFlweXFWbzRqLUc0SHNOM0pGSFBWSjZYcHZtNlIyVjRMLThvQ2dSdlZvdGRGclRJX3RjVGRJYVU?oc=5",
@@ -306,6 +383,17 @@
     "country": "VN",
     "topic": "Policy",
     "query_label": "Vietnam energy policy decision"
+  },
+  {
+    "id": "c4fc90531aee6de1",
+    "title": "Feasibility study ongoing for Batangas port designated to serve offshore wind industry - Magzter",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSVpjd3RVWVdvVEswSG1FWFd3aFNZY0NDZjBaR2Nkc1Q3U0xSRmNvaWt1U3dYQkZ2S2wwbUV2ZGRhSlAtNHJWWjdid1YyazJBYXpxNUZZQW1semFVemFtZXM3V0prSkZTMzhIczlia2FrMExYdzhzQm43UEZac2tGcHRydUNiTk1iWF9mOG9ZMlZnOGZINFJ1OG5LYmUxMklZa3B5cWx6ZGJLNndXeHg0LXJpbWwwZlZUdlZWTzRLcjREckNVbmtOZUNpUmIxLXhfNGp0d0htOGlETGhxaUhGSENLTG1BV1J5WjY0?oc=5",
+    "source": "Magzter",
+    "published": "2026-11-30T17:50:29+00:00",
+    "fetched_at": "2026-12-04T11:29:18.523134+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
   },
   {
     "id": "2a71858ba1636eff",
@@ -6006,6 +6094,17 @@
     "query_label": "Philippines Green Energy Auction"
   },
   {
+    "id": "9198a9ae5f3f76b0",
+    "title": "India, Singapore explore 2,000 MW cross-border power link - Power Peak Digest",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUhNYS1TU2phVnFuODJDUVlab09YRGtlUGRUQTk5bUp4R1Z1U1VtQVFRWmpfTlF4TkdlQXJyRGZHdWdGSWZrNmxxT0dEc01ka2RaWFJmZWZNenFreXEtcmFqR2xqNjZjZ0VLTi10VkhUTnZEZVhOMFh1REFKRUxUQQ?oc=5",
+    "source": "Power Peak Digest",
+    "published": "2026-10-09T12:56:32+00:00",
+    "fetched_at": "2026-12-04T11:29:41.665997+00:00",
+    "country": "SG",
+    "topic": "Interconnector",
+    "query_label": "Singapore power import"
+  },
+  {
     "id": "70fd927fb3b23560",
     "title": "MOF: ASEAN Power Grid offers Malaysia opportunity to solidify regional energy market position - The Malaysian Reserve",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWi1CMnBjOXJFd0NFSm1falNRVXJMRUJvd3I1dnJqenZDYVo2cm5Ra21vRGR0YXpvZGZrOVhRdl9XT1AyOUQwSy0wXzhVMTh2VnZodU4zSEEyOHlybHRYeUZ3eVp1Q1RsUV9KSHhCbEpXX0JCVzQyU2pXenVDUld5UFFZVk5CcVZ3LWZpUUpRR3JzWktaWXY2T3UzTlc3Vjdja2NmWU0zMDg2Y2pHcTg4T2M5alduSGx0Rms5X0p6VXZfdGJzLTA1Q1loZElpYXlvMUE?oc=5",
@@ -9953,6 +10052,17 @@
     "country": "TH",
     "topic": "Interconnector",
     "query_label": "Thailand cross-border power trade"
+  },
+  {
+    "id": "d91e874fad89a24f",
+    "title": "‘Complete leap of faith’: PM Wong on his decision to step into politics - The Straits Times",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOam93ejViTUtpT0JXMFVJQnBXNExET3RWUWpRaERndVJ4T0pXZFF6SmdFZFpfNGtZQ3BiSzRHdVlMcGJhOUo5alZ2YXItbWhEdmtsZWpWUTF6Umk2OU1hNWVzd2R1Q2xncmZmWDhsYlJ3LXZZTURFaFBzSnJZUWNYeUloVnp5QWFjS0VBOEtPY2lyNnAyUDQ4cEY1ZGNld3BURTZwZGwxWlBldW5zMThUNUdTdU5LWjQ?oc=5",
+    "source": "The Straits Times",
+    "published": "2026-09-10T07:00:00+00:00",
+    "fetched_at": "2026-12-04T11:29:43.067073+00:00",
+    "country": "SG",
+    "topic": "Policy",
+    "query_label": "Singapore energy policy"
   },
   {
     "id": "e71732e77212f029",
@@ -16388,115 +16498,5 @@
     "country": "SG",
     "topic": "Interconnector",
     "query_label": "Singapore power import"
-  },
-  {
-    "id": "48964823a094268f",
-    "title": "Tamco to assemble Hoymiles Battery Energy Storage Solutions in Shah Alam - Yahoo",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjVkZTJFUk1sSG03aDl5ZnVIbFdiWF90QTZhZE1BSDl0Z1RjNnRndjIwTjhlOXI3a2t4YjdZZy15OFo0dHpDdXZxUjFnZ3d4dmJKTVFSdGtxZ0lMcm9sMXl2YlVfdmluczB0a09tUWdjTWtSSU5pSG1YY2ktVWllODVzWG1DdzY2SEpvTl9R?oc=5",
-    "source": "Yahoo",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-07-21T00:03:08.326901+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "aa9097ad2cf94d7a",
-    "title": "The sovereignty hedge: Indonesia’s $1 billion bet on the New Development Bank - Lowy Institute",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeE51Q2J2SVRoLW1jd3hZcEJzOFc3SlVMUGZqNnZJcV9pU2V3OXhCLXBJWS04SV9mUVdab2czNC1WR0xwMEhjSVF1VnFGTlhaczJnU2ltcW1Id1k5UnVKUFE0N2Zhd051NHl3b21EWmpYSXNGVzBKQU16ejdHWUxjLWwycFJxalF2VldwV2txSmdtNGtKMHJlQUo3NXFMSWtld3VESTZsTlhhSXRsYmV1RmZoejgtSVY5bXNTSw?oc=5",
-    "source": "Lowy Institute",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-07-31T00:09:59.987250+00:00",
-    "country": "ID",
-    "topic": "Policy",
-    "query_label": "Indonesia JETP"
-  },
-  {
-    "id": "bcef909de8f994ae",
-    "title": "TNB supplies power to 36 data centres through 1Q26 - The Malaysian Reserve",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMi03dWNEejl0Y3pjX2tacDJqckdWeGlDQjFDT3lSNWhhVXlhNUNNNTJ0R2k4cVRiTURsX3R4SjFYbTdjM2RuZlZ0cU1FdC1HeDA4YVlWeUplNVFVMy04OFlyWVBqMUhzZlBJb25qRjhwOUVwWXMwck5kS2FJZGVrOHNkQ1BlbVhvT294WFVMN3pxLU1lekNCcnF3?oc=5",
-    "source": "The Malaysian Reserve",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-08-05T00:10:44.741752+00:00",
-    "country": "MY",
-    "topic": "Grid State",
-    "query_label": "Malaysia grid state of network"
-  },
-  {
-    "id": "24bfc5e6e790238a",
-    "title": "Sungrow Commissions Malaysia’s First Grid-Forming Battery Storage System, a 100MW Project for TNB - finance.biggo.com",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkTENadmZwaldWWTRCXzBfQVlkMFJtbXVzRVdkV3oyN0tteXh5a1hKcV9tREF1em9RVm0wbTViaHJyZGltS2hDQURpRDA1Z212eW04ZXV6OHYwS1o4aW4tZnplazVjSmFQVjRsSmNNdkhXR1JUeUE?oc=5",
-    "source": "finance.biggo.com",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-08-07T01:43:01.832810+00:00",
-    "country": "MY",
-    "topic": "Grid State",
-    "query_label": "Malaysia grid state of network"
-  },
-  {
-    "id": "dd812b564ac5f4ba",
-    "title": "Can Singapore and Indonesia’s energy push kick-start regional power grid? - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTQzRzRiYW1rS2JJemV0V1hocGxPaXNERWNOWDNSQXBabnU2UUZYRkliaEhlbkRKVWtSdkVJN0hoa2tBVDRzVnlqb2ZlNlhxdEstSXBldnk1d1Q4SUZveWhvdURGeGVJUzlobldQa2kwRDdxR29XczNfRUJlM0pqTjRKakIwckJTVWhYUURGQ1ZqQkJ0akR6eFFPbUZpUUs3Ry0xRVM2ZXk1b1pwLVo1cTExT0lodlVEYk1WZlNCNVU3ai1TVXVR?oc=5",
-    "source": "South China Morning Post",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-08-18T23:28:34.389897+00:00",
-    "country": "SG",
-    "topic": "Interconnector",
-    "query_label": "Singapore power import"
-  },
-  {
-    "id": "2a5a6f8cd47dd16d",
-    "title": "The Philippines’ mid-merit gas auction: Right policy. Now technology choice is everything. - Power Philippines",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0NCN3N4RW1TT21TQ0NMM3kxYXY2eVFqTlluc1hITl95TC10Ykd6YjAxdTJkbVh2bjFMTFQ3WUcyeDd1WGV2RF8wNnFJR25YcEpfX2NxdU85dTJLLUEtSm9GdVNZU1FLNUJBTmFfc3M5MWNvUnlXNDNKampGbzVoN0k0TGcyMUVGZXF5VGlxZkZaOEZyaUQyWGEwdURrQ3J1eEVwbDcxZ1JJSnhmblcyU0stUmxncGM?oc=5",
-    "source": "Power Philippines",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-08-24T23:27:55.971700+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines energy policy decision"
-  },
-  {
-    "id": "516366305f053fd1",
-    "title": "Seascape to file plan for two-platform gas project offshore Malaysia - Upstream Online",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU3ZqSlNrVTQtYmN1UXhFYnU2VjNFTWZpSDh0aU9lRnF2WWQzYmNJb2ptWmFUUDhRU1dzQnN5TnJKZndWNEY0MEdnRVA1QWJfN2QwcWdlSVNiUkVuU2hOa1lxQW56bWt2TVlYazRweGw1U2VuNk84SEtoRUVTdVRwMU9EZjFFaWN4UE9sQ0w1N2RNYy1lQjRWNmllUXlTVXMzdFNmUXlkSG4xTHdYLUp6c1J4XzQxMzR5RXNucGtBM2g2SFA5ajR0cQ?oc=5",
-    "source": "Upstream Online",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-09-06T00:46:43.805107+00:00",
-    "country": "MY",
-    "topic": "Offshore Wind",
-    "query_label": "Malaysia offshore wind"
-  },
-  {
-    "id": "1cc499a4663027ba",
-    "title": "Singapore and Indonesia Target 3.4 GW Power Trade and Article 6 Deal - Reccessary",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1o5aFhoRmMxYnZuQnlZemxldS1sb1lBSmhkY0RiTmM0cVU1STNuQTBIdk1pVlZVbHJJT0lVWG9uWjRqUEJoSEtOYldDMEFUejNpbUt2MFFtTTlhS090a080dm8zTFlQakhidGh0MU1KTWgzUDUyTnpjOENfQUVNM0xUQWlBRDQ?oc=5",
-    "source": "Reccessary",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-09-17T01:16:11.600600+00:00",
-    "country": "ASEAN",
-    "topic": "Interconnector",
-    "query_label": "ASEAN Power Grid"
-  },
-  {
-    "id": "f2396e0404d0ff34",
-    "title": "New MOUs power Singapore-Indonesia 3.4GW electricity trade goal - Singapore Business Review",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZnB2ZmQ1OFJjMTY5b3Y2RlhxN053Vk1iZ2ZsMWk4VVl1NmNxcHk5UGtpcnJlLUtwck8zcU5WRW9HaDdUcVZhTkZON2o0SDRxRHhzRXJyRE4wM0xSdHdxY1NnSS1qNEZaaE5HWFhmbk9DMC00Z2tfUG0yWmFQOHAydXZZYklaOGZldHJtdUx5Zw?oc=5",
-    "source": "Singapore Business Review",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-09-18T01:11:23.873522+00:00",
-    "country": "SG",
-    "topic": "Interconnector",
-    "query_label": "Singapore power import"
-  },
-  {
-    "id": "4b3d7d0522bfd18c",
-    "title": "New Zealand opens waters to offshore renewable energy - Asian Power",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanlrOFNIYnY1Yl82NjZoV3BJRGxiejVhSWh6YnB3S3p0QlVsdkVfb09nZXVKTmxXY1hoT3lxVHdWM3kxdGZUeTRrVENJb1dfYWtoNk5PcEUwWEkxYWRpR3VvM3NaVnFPNGpBMVRGckM5aFoyb25CU2RqVlg5NnZRZlRmSHIzLUZUOTNkb2dnMmo0UXhCell4TA?oc=5",
-    "source": "Asian Power",
-    "published": "2026-07-07T07:00:00+00:00",
-    "fetched_at": "2026-10-31T02:13:06.469246+00:00",
-    "country": "ASEAN",
-    "topic": "Offshore Wind",
-    "query_label": "ASEAN offshore wind"
   }
 ]

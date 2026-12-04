@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-03T22:03:19.852703+00:00",
-  "new_articles": 432,
+  "last_run": "2026-12-04T11:30:01.686290+00:00",
+  "new_articles": 437,
   "total_articles": 1500,
   "queries": [
     {
       "query": "Vietnam HVDC",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "query": "Vietnam offshore wind",
@@ -15,8 +15,8 @@
     },
     {
       "query": "Vietnam interconnector",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 10
     },
     {
       "query": "Vietnam PDP8 power plan",
@@ -36,7 +36,7 @@
     {
       "query": "Vietnam grid state of network",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "query": "Malaysia HVDC",
@@ -51,7 +51,7 @@
     {
       "query": "Malaysia-Singapore interconnector",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "query": "Malaysia NETR roadmap",
@@ -86,7 +86,7 @@
     {
       "query": "Philippine Energy Plan",
       "status": "ok",
-      "count": 15
+      "count": 20
     },
     {
       "query": "Philippines energy policy decision",
@@ -116,12 +116,12 @@
     {
       "query": "Indonesia interconnection",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
       "query": "Indonesia RUPTL power plan",
       "status": "ok",
-      "count": 20
+      "count": 8
     },
     {
       "query": "Indonesia energy ministry decision",
@@ -176,12 +176,12 @@
     {
       "query": "Laos hydropower export",
       "status": "ok",
-      "count": 13
+      "count": 10
     },
     {
       "query": "Cambodia grid",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
       "query": "Myanmar energy",
@@ -225,8 +225,8 @@
     },
     {
       "query": "JETP Southeast Asia",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Mekong power trade",
