@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-04T11:30:01.686290+00:00",
-  "new_articles": 437,
+  "last_run": "2026-12-05T04:11:55.805305+00:00",
+  "new_articles": 409,
   "total_articles": 1500,
   "queries": [
     {
@@ -16,7 +16,7 @@
     {
       "query": "Vietnam interconnector",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "query": "Vietnam PDP8 power plan",
@@ -51,7 +51,7 @@
     {
       "query": "Malaysia-Singapore interconnector",
       "status": "ok",
-      "count": 12
+      "count": 20
     },
     {
       "query": "Malaysia NETR roadmap",
@@ -66,7 +66,7 @@
     {
       "query": "Malaysia grid state of network",
       "status": "ok",
-      "count": 7
+      "count": 20
     },
     {
       "query": "Philippines HVDC",
@@ -91,7 +91,7 @@
     {
       "query": "Philippines energy policy decision",
       "status": "ok",
-      "count": 17
+      "count": 20
     },
     {
       "query": "Philippines Green Energy Auction",
@@ -116,17 +116,17 @@
     {
       "query": "Indonesia interconnection",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "query": "Indonesia RUPTL power plan",
       "status": "ok",
-      "count": 8
+      "count": 20
     },
     {
       "query": "Indonesia energy ministry decision",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Indonesia JETP",
@@ -141,7 +141,7 @@
     {
       "query": "Thailand grid",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "query": "Thailand cross-border power trade",
@@ -161,7 +161,7 @@
     {
       "query": "Thailand grid state of network",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "query": "Singapore power import",
@@ -176,12 +176,12 @@
     {
       "query": "Laos hydropower export",
       "status": "ok",
-      "count": 10
+      "count": 13
     },
     {
       "query": "Cambodia grid",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "query": "Myanmar energy",
@@ -225,8 +225,8 @@
     },
     {
       "query": "JETP Southeast Asia",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 20
     },
     {
       "query": "Mekong power trade",
