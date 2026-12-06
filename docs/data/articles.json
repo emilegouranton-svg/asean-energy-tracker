@@ -1,5 +1,38 @@
 [
   {
+    "id": "22f974bae828c4dd",
+    "title": "Philippines begins building first offshore wind port - Ocean Energy Resources",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0JEVm1NVm1zRUxYYlJUcTRIQS1wWVNOQmJSWmNXUU93bV9jUEV3elEwenlsa010b1Z6cExmY1lWU3QwU3pCQUNyd3FUWVEwQTlzMnNlOVN4S1VfYXdPM2JBOTl1OHNUQ0dZSnNQSTFDeVN0S3lwV3pPdUJENTdpaWpDaF9YdlRtYVU1dklObklOeHVldXNsRUtqWGhKelE?oc=5",
+    "source": "Ocean Energy Resources",
+    "published": "2026-12-05T12:49:11+00:00",
+    "fetched_at": "2026-12-06T03:47:02.830889+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "ab42ffc4df8422c0",
+    "title": "Malaysia, Singapore advance energy and water cooperation, work towards five bilateral agreements - The Edge Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zU1dXV0txTW1BY2VIQ0l1RUlOdWVMcDA3eG85NE9pMUFfelpjODZBd2Z4SDJKSnpnY3hJVjZTM1A4LWswdGxRb1FoZTNSUGFL?oc=5",
+    "source": "The Edge Malaysia",
+    "published": "2026-12-05T07:19:58+00:00",
+    "fetched_at": "2026-12-06T03:46:45.990541+00:00",
+    "country": "VN",
+    "topic": "Interconnector",
+    "query_label": "Vietnam interconnector"
+  },
+  {
+    "id": "2bbc28f3e6da73f8",
+    "title": "ADB collaborates on power grid development and provides credit support to the private sector. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdTVVZmlKckFJN1dHNFg2YUktTXJQNFNRMTRPX0dFSG1SU2prakFUaGlIQUxET2dmLVJ4Y2RZeDg4TmFQN3dRVXBPYXYza3hpS0c0MF9MaXNlZVhkaHBlSkRfTWhaZGVGSS1rT1lRejdyVVhCdFdzNEc1d3hlcVFQZDREMGNyUnQ5WkwyRF9rVTFNbXpLWC1pNUp3?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-05T05:39:26+00:00",
+    "fetched_at": "2026-12-06T03:47:43.298236+00:00",
+    "country": "ASEAN",
+    "topic": "Policy",
+    "query_label": "ADB Southeast Asia energy"
+  },
+  {
     "id": "0913da79f7d516f1",
     "title": "Offshore Wind Expands as New England Tests Reliability and Philippines Builds Port - cwibc.co.id",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uVldHVjZrVWVWajJIeFRRcUxiZzhrd3FUQkdfWkM2QkhmbHpCX043MTVmeDl3Skg3TU9YUVpXMEtyMlducWp0UTBIckVXdFNIR1VXU3JCUHFOVWNNc1ZSSGFJOA?oc=5",
@@ -264,12 +297,34 @@
     "query_label": "Philippines offshore wind"
   },
   {
+    "id": "03d7ac3d9d751fbe",
+    "title": "Energy organisations call for EU funding support for LionLink interconnector - Windtech International",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYXNaMjROdm5UUWpUNld2emJnVk5wbzgxTHhTandMTVVwWmozUlgycW9RdHQwdjh0aWVVc3lTY29JUWl6YjJfNVFjeDhjcmliY2JqNWhzSnBMWkNOZmVIb1lncGRWSERhQjB1M3ByUmRwM0VRRlBRMHktR1BXaXdpQnN0R2V3YXVCdUdNMHpTY29vN2hOTDNaRkFXeEk5WUwwd1BEY1gyMVZudmU1RXlocUVEVzRXUGpabmJzZVpaNGZSdTV5LXZ3S2Noc1JBbVp3NWFhcA?oc=5",
+    "source": "Windtech International",
+    "published": "2026-12-02T09:21:22+00:00",
+    "fetched_at": "2026-12-06T03:46:45.991329+00:00",
+    "country": "VN",
+    "topic": "Interconnector",
+    "query_label": "Vietnam interconnector"
+  },
+  {
     "id": "0526a73c2daae019",
     "title": "Spearheaded by the Department of Energy (DOE) and the Philippine Ports Authority, the dedicated port resolves a major supply chain bottleneck for wind turbine assembly and installation. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmdfQ3pwV01hNVVjYzdzdkR2SHJnaWQ0OG12bTRFM2pHNHNyNWlDZ0ZBMTlrTEd6cVE3MjYzUy1nY0NjNXFYQ29ibGZWZV9oYVNtMzZQa0p5eHpEOXVuTnJvT1QyeEViWDZ1NVZZX01ldWIydmllSmNqSmo5Z3ByUU9NcU4tXy02VFFvaHNMT3VNNHpkcldMUzhONldtOVQ1MWR0aG1ZcTBnTUF1dDZOV3hhX3VJNmdxejFOR2J1eWF0VE9Wc1RkV0xfS1JnaU91blVXWDdnemc?oc=5",
     "source": "Facebook",
     "published": "2026-12-02T07:48:03+00:00",
     "fetched_at": "2026-12-04T11:29:18.522842+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "0c7040c979f4b16a",
+    "title": "Spearheaded by the Department of Energy (DOE) and the Philippine Ports Authority, the dedicated port resolves a major supply chain bottleneck for wind turbine assembly and installation. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1FmTklOV0s0Z19wOTAwUFczM3ZmeGl3MXRFZFZMSUV5VE5TUkVyT2VtaDVKYjg0Y2U5OFp2czhIZC1tWnNDSmV5OXcxWXBzclUxaEU2NHE4MXhOeGhULXFVU19XM3dDRC11NlZ6eUh2cWtIUno4bkw2ZFRTQ2czc2ozb0E3RW1MWENydEVLYTRITlM1UUVYckF4MG9BMk9Zb0NFOHlOdVlwS3pGZXdnWWlCV1RiSFpmWjlFNUJncmpCTEhvOXh2YlF5NVNXRlVtTnJBMWthcw?oc=5",
+    "source": "Facebook",
+    "published": "2026-12-02T07:48:03+00:00",
+    "fetched_at": "2026-12-06T03:47:02.831440+00:00",
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
@@ -328,6 +383,17 @@
     "country": "PH",
     "topic": "Policy",
     "query_label": "Philippines energy policy decision"
+  },
+  {
+    "id": "22f80c825862e0d7",
+    "title": "Thailand keeps household electricity tariff at 3.86 baht while businesses face 4.73 baht - Pattaya Mail",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2Y4eld2bnN4WlFTOWM4ZzZabmJqTFFXNEtVS1RhaWVUOUxaTmQ1ZVhoTXNjWXlycE9qZnNNRWhZOWluRVFjMUJfamRVaUNadFlOQ3g0NWVoa0k3WWZ3bDVnVVNyQXlMNUUyVEpqaFU5Ri1rOVpGbFZ2bEhPVllBc3VGOE05a0s2ZDFXMjFGc0RwcUhPZ1lPRElnb2xfSTk3ZTRuU2FPZ3FKRFRnTjZYRU9XeU9CVXd6eHFoc3loRWdReEJPQ0RhVW1CWTJIa0Q2QUtBX1lB?oc=5",
+    "source": "Pattaya Mail",
+    "published": "2026-12-01T19:09:25+00:00",
+    "fetched_at": "2026-12-06T03:47:25.137758+00:00",
+    "country": "TH",
+    "topic": "Policy",
+    "query_label": "Thailand energy policy decision"
   },
   {
     "id": "3e8a84aac53c2c09",
@@ -1747,6 +1813,17 @@
     "country": "KH",
     "topic": "Grid State",
     "query_label": "Cambodia grid"
+  },
+  {
+    "id": "d51cb34f3da55b1a",
+    "title": "MITI says still early for NIMP 2030 mid-term review - The Malaysian Reserve",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSExKbmEzVHc3WjFYM1dJay03V3FRRGVUQ3VDSEdZOVpQTjdrWVY5a1BnVVNoQ2dwWWZacjRBX0dSSThEbUdLZXEyaXhha2VSVUFPQTM3VVFzZlRaVS1Qd2lQdHg2Z2hlZFd3NTdOYXowQlVTR1R2MWZjSXYzdlllSEJlaDdsYU0tYkZjNmVFZFhwOWlaUkFvaHR0Zw?oc=5",
+    "source": "The Malaysian Reserve",
+    "published": "2026-11-19T08:00:00+00:00",
+    "fetched_at": "2026-12-06T03:46:57.235513+00:00",
+    "country": "MY",
+    "topic": "Policy",
+    "query_label": "Malaysia NETR roadmap"
   },
   {
     "id": "a2e8f0c0719a1f2e",
@@ -3320,6 +3397,17 @@
     "country": "VN",
     "topic": "Policy",
     "query_label": "Vietnam electricity price reform"
+  },
+  {
+    "id": "6edd27c06a4b3cee",
+    "title": "Why Master Tec Is Positioned to Ride Malaysia’s Grid Upgrade - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTdSVVpQRkRqX2I3MGJFUVB2cWFtdjVVT2NCNE9EaG1MOW41RmQ5M0tnOFVnbXZyLWJ6b0lqZ1hqRWo0SXhrMk11Yy1LX3FFeFNJaGFoX0FkQnpMOVR0MElSUDY2Z0JJS2U3OTc2RV9NR2ROTzMxaklzZG5abVZ1NkY0QWZ1bFNPa1NVODdvTlQ0MmJ4bWZ6RGtSNzhmOVM3eEZ6dFg5M1VRUQ?oc=5",
+    "source": "Moomoo",
+    "published": "2026-11-01T07:00:00+00:00",
+    "fetched_at": "2026-12-06T03:47:00.082835+00:00",
+    "country": "MY",
+    "topic": "Grid State",
+    "query_label": "Malaysia grid state of network"
   },
   {
     "id": "0cde9b5b27fc5fe6",
@@ -8151,6 +8239,17 @@
     "query_label": "Philippines energy policy decision"
   },
   {
+    "id": "ef7d116be64d0c5e",
+    "title": "Sungrow Powers Cambodia's Large-Scale BESS with Black-Start Capabilities - 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGFjbUZ5Qlc3ZWEzSXN3WFNCTzJjbUhxenp4SG9CSlBnb0pfUVYyblA3Ukt0RUlkMDNDR2ZNMFp2Nm5FWEZMRmVGVENkTGQyc255NFhIdEozMXV3aHk2R25hTUR6TE1SeGlkbDFBWnBtOEt4TnNmS0tzT0E5dTVTOUo0YkZUNnBrLUxqRnJlQ1BacnNUbVEtVDB0Tm03V216QjlRTDNMSUhZR2tJNGtqcTU0b3kwOExQeG5tY01OSkQ?oc=5",
+    "source": "巴士的報",
+    "published": "2026-09-30T07:00:00+00:00",
+    "fetched_at": "2026-12-06T03:47:31.850074+00:00",
+    "country": "KH",
+    "topic": "Grid State",
+    "query_label": "Cambodia grid"
+  },
+  {
     "id": "c87a4e47a65ffbb0",
     "title": "DENR: Clean energy vital to national security, sovereignty - Philstar.com",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOVFJcXZhZFdTUFdTMkZnNHlMcUkwc0c4V2xDQ3B2U2hUeVR4R1RrdkQ0Z1RHal9ELXh3TG5LbV84c2ZsWHFibFBwU2dNNXdnRXJZc3pHV2k3OXQ3UE1JZ1NmX1AtRHA4NlVzMmFJd3diaGdScGNfSEhaTlJ3ZndfU1lSdHFTczlDcjZYczFROFhBTDhjRVlscjNqd25xNXk0MUw0QVAzbTlTWUnSAbIBQVVfeXFMTk1ZNDkwMnBzaVpNM25yb2NndFpocW5EM0Y5a2t6akp0dFptTW5HNEJWZVBETGh4ckJHSEs0aGRkMGR3NmdWX2hNcWVqTGl1X2pOZ2xsV3pzQVl1aDZPTVVicUxuWS04VExIVjMxSTBkSHppRVBnUERoUGgwRkt3ZC0ycVZoMkFsNkJjU2FacmdwRlpPRDdnUVZvTjZYZ3lLcWV2MG9fRHlLZGZSeTFrQjNVdw?oc=5",
@@ -10230,6 +10329,17 @@
     "query_label": "Singapore energy policy"
   },
   {
+    "id": "e235b5c3adaef877",
+    "title": "Malaysia’s data centre boom is becoming a power story - ET CIO SEA",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORWJtaW9jcDNCalBLbWJGMTNGc0ZWY3YxSHlyRS1DT2x2S2NTQUd4cjJGbF9SSGNvS1JRTmx6NkltQkNUNm9ha2pvbkpvaVpvMUhNY0dQMjhIMG51MFlGLTQ5U1M0V044UzhuT1lKQnNyZjl1Y0x2ckFSdjNZblNvdnk2X0hTNkwzR2F0NzMxWHpjelU1ZTdzRkt6b0d5aXR4ak90VTVFTDVQZjh2ZUZGSFdacHlHYmo2bTlNRno4WVc1enJlcFhwU2pB?oc=5",
+    "source": "ET CIO SEA",
+    "published": "2026-09-10T07:00:00+00:00",
+    "fetched_at": "2026-12-06T03:46:58.722578+00:00",
+    "country": "MY",
+    "topic": "Policy",
+    "query_label": "Malaysia Energy Commission decision"
+  },
+  {
     "id": "e71732e77212f029",
     "title": "YELLOW ALERT RAISED OVER MINDANAO GRID The Mindanao grid will be placed under yellow alert from 1 to 4 p.m. and again from 5 to 7 p.m. on Thursday, September 10, 2026, according to the National Grid Corporation of the Philippines (NGCP). A yell - facebook.com",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDV1aFFUc0ZuSlF6RjF5M042amVSaGFmYlhHaGhRMDBzeEY4UEZUclBZYWtkaDBvNy1GZ2pCRTlVRkJMby16LXpITWc1SUVpbG5mY2xFV0ZkOVpFZExacEdoM1lWUDNQRHIwMEtHSHF2UXhMRFZVSmN2QUdpQWZyNWI3cFJIMEs2dk1xVkdCU0RKcGlDS2NRMkp4YXFlci14VnpZcXdzNWtaMGhMTEJCR2ttczcxdkVVbXBOaDdhUDdVZjNBODFYSDFKZlZMUFZ3WC1MMDJNT1gwUE1OcmVR?oc=5",
@@ -10514,6 +10624,17 @@
     "country": "PH",
     "topic": "Grid State",
     "query_label": "Philippines grid state of network"
+  },
+  {
+    "id": "11dad60d63716ea6",
+    "title": "Industry and trade sector proactively implements strategic technology development tasks - moit.gov.vn",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVFFSRHM4UVFlUkJ3a0RiSlpfbGN6aDdla2RITFNYUDRmVEpmRXZwZ1NNYWoySmNpcUZ3TGJCUWUxWDhweDZoUVA1bFlWeFB4MTRlSW1iNG5YWGZjTTJPb1c4dGhuSXQ1S3JFZ1J6QjViNHQxS3cycEJ5bTBCZ25hT19hSmRnd3NyQUpoR0FrYkxrOTc3OWhld1RrYWtLQWc3OV9KT05TRmUxcThINlRWcTFsT3NQUktWWG5jTg?oc=5",
+    "source": "moit.gov.vn",
+    "published": "2026-09-08T07:00:00+00:00",
+    "fetched_at": "2026-12-06T03:46:48.894917+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam energy policy decision"
   },
   {
     "id": "94f1dd1b65807319",
@@ -13231,6 +13352,17 @@
     "country": "ID",
     "topic": "Offshore Wind",
     "query_label": "Indonesia offshore wind"
+  },
+  {
+    "id": "66c01e50b42628af",
+    "title": "Taipei - Ministry of Foreign Affairs Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekgtYTZma3VueEx2WjcyaER0ZWIwQmtSWFk4MF9wQklqNV9uODVXRUUySDJnZ1NlSFBhOWxkbVFRWTNkMjNOM21peEFUY2MwSl9Nd0xWUFhkSVRJZFUwN1d0WEJBYU1KWUtOYkhqVUNOWU9WVS1uc1lpbGlVS0h1LWN4SmNRYUpXSy1sdV9HTUI0TjZsblBLQkRYMnJWM3lzVG91Y0dlMlV1QnN4YU8tX2VVV2wyTEk?oc=5",
+    "source": "Ministry of Foreign Affairs Malaysia",
+    "published": "2026-08-09T11:54:22+00:00",
+    "fetched_at": "2026-12-06T03:46:54.365840+00:00",
+    "country": "MY",
+    "topic": "Offshore Wind",
+    "query_label": "Malaysia offshore wind"
   },
   {
     "id": "23a828de64d125b6",
@@ -16366,137 +16498,5 @@
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
-  },
-  {
-    "id": "f3223985febd3839",
-    "title": "New MOUs power Singapore-Indonesia 3.4 GW electricity trade goal - 煤炭资源网",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcGNybTRlU0Q0TG5aaWZ6SFlHWTlKUHlXSXM2bFN4TTZzdnQ4XzdQV0tKSnlEb2Y0VDFjRmtXY2d3ZkFpN3ktNE5rM1dTMUtZdEU3NVV5d2hiOEhSaGlQZnEwN1NHMmtq?oc=5",
-    "source": "煤炭资源网",
-    "published": "2026-07-09T06:24:14+00:00",
-    "fetched_at": "2026-09-03T01:03:13.756891+00:00",
-    "country": "SG",
-    "topic": "Interconnector",
-    "query_label": "Singapore power import"
-  },
-  {
-    "id": "5e3c311a424d3b97",
-    "title": "Thailand to Revamp Renewable Energy Power Purchase Policies for Lower Costs and Consumer Fairness - kaohoon international",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkTGRfcGZJMnM4bVdRUk5XdUl4Uk44WE50M2ZoMHRFNkZUOUYwRzlBUGNPR1ByWFVkbUdndDNucUVCZ25jYm5KeDJMbFVfWkdCci1KQndhTUFHZDBTLXJ5VFRpbw?oc=5",
-    "source": "kaohoon international",
-    "published": "2026-07-09T05:08:07+00:00",
-    "fetched_at": "2026-07-10T00:13:08.623904+00:00",
-    "country": "TH",
-    "topic": "Policy",
-    "query_label": "Thailand energy policy decision"
-  },
-  {
-    "id": "f8d97f5025450ba2",
-    "title": "EEW Group triples South Korean capacity to ride offshore wind boom - Asian Power",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1M1ZFlvSnV5UmR6M2VWT0JDNzVJcUxENm94ZkxVTkUza0prUnBaMUZTUmVnVUxSbU4yUURUVnZ1amVYSlQtbC12U3VOcFh2Uk4zeTI0RDdDdDBZTTZLcExlUnd1VzNNaDhSSDR6eUJkSHhFbWxsSWZ1Sm9YZ01wVGlyd1ZlblA3MG1MUzNCNFVnMzlxa09fVE9xMXhsTUFXSDNDVjJzLW9FQQ?oc=5",
-    "source": "Asian Power",
-    "published": "2026-07-09T02:03:09+00:00",
-    "fetched_at": "2026-07-10T13:25:28.106944+00:00",
-    "country": "ASEAN",
-    "topic": "Offshore Wind",
-    "query_label": "ASEAN offshore wind"
-  },
-  {
-    "id": "19e6353321e48f80",
-    "title": "Grid bottlenecks threaten Southeast Asia's energy transition, report says - MSN",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFZ6bWt5ZjhHZk9DZzNmLWprQTdUSTVEMUZWd0VtT1FXemt3eDFrZXpYYkRkRGVMVDdJWU5mamFGQXhpZGZGN19yR3RPX2RYZnNVeXh2QW1ZR2pWV2hhYUloQ0RGelVVWFNyMjk3QmNoVmdEX05mTDdrMVdCVWFwdE96eFFzODVoR21KWm15Wm9Sdk5ybTJheUJEVmU1b0xzSFoxNF82dnhUTlFsdzkwa0VWMk91c3V5Vl9sX1hR?oc=5",
-    "source": "MSN",
-    "published": "2026-07-08T22:25:51+00:00",
-    "fetched_at": "2026-07-16T00:04:17.590820+00:00",
-    "country": "VN",
-    "topic": "Interconnector",
-    "query_label": "Vietnam interconnector"
-  },
-  {
-    "id": "1d2065219faad9c6",
-    "title": "DoE suspends offshore wind auction - BusinessWorld Online",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3FGUEg1YlFPVEQ0akpBNmYxS1RtdHJxM1NwLUpqMFE0djNwQUdDOHM4MUYwdHJfb3FrQlVEcm1rSkJTdVdrWWs2TEFGeGdtOUpvLXUyTjktYVhRM09xd2NXWHlHVVFHUHRnNWl1dkVRZXVHUFU3Q0g4alBfR2pzSm8wMUo2bkoyTG1lX1N4MWpGQQ?oc=5",
-    "source": "BusinessWorld Online",
-    "published": "2026-07-08T16:06:36+00:00",
-    "fetched_at": "2026-07-18T23:59:21.199501+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines Green Energy Auction"
-  },
-  {
-    "id": "d31a147ac3beb92e",
-    "title": "Own the grid - BusinessWorld Online",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZ2xYTzBwSmpvQzF5VmNfVmNvN2ZnWVJuODJUa1diblZkRGVseVY2b2c3d3FaVVQwNXprLXdjcXV1ZVN1ZUFpdVVmcjBBWU9hLXBDVS1fanAyUjB1amdQQXlMV2tSTTdLcnJDQWtTdmVWZw?oc=5",
-    "source": "BusinessWorld Online",
-    "published": "2026-07-08T16:03:14+00:00",
-    "fetched_at": "2026-07-09T00:18:02.361467+00:00",
-    "country": "PH",
-    "topic": "Interconnector",
-    "query_label": "Philippines grid interconnection"
-  },
-  {
-    "id": "ccbd50649bdb35b0",
-    "title": "Offshore wind auction put on indefinite hold - Philstar.com",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnJkQ1dvQzlXUzVfLXFjTTJrZWVkSVZ3bVVVNEhjcXRMczJCYTR3am5TalhSRTRjanJ1UkIxVkhBR2Q1ZlhEaDNrOHlrMTBvZmlpUjN2c1lDb0lLZ05GZGJsaTMtR2l1bHA0VWZuYkpSaHpOWVh3cktMS2dFeE41Q3VKVmZJQWtJLVVqTXFIbU1hcl80N1FnbUVR0gGgAUFVX3lxTE02UDdPUnlGR2J2Znc3YlItRHplaHZBMy1rUHlvajB5MDhjaVhobHhjbUJxeGp6akZnUWlzQ0FWbnN4al8wN1dIVkZ6TWZraUZXX2Q3ZFp6RVJ3TFRPZlpYR0ZQWDVrQWxkLXNPQWM5aHNkZGlQMzRfMlBlQlRXZzZ1WmptRy0teG10M1pfTldsWl9ZT2VaUGdrZDZkSThzZ0U?oc=5",
-    "source": "Philstar.com",
-    "published": "2026-07-08T16:00:00+00:00",
-    "fetched_at": "2026-07-09T00:18:00.705377+00:00",
-    "country": "PH",
-    "topic": "Offshore Wind",
-    "query_label": "Philippines offshore wind"
-  },
-  {
-    "id": "159e5791f72ebe4b",
-    "title": "Vietnam Introduces New Offshore Wind Framework Under Decree 272/2026 - 4C Offshore",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUppMGxGZHpoMG9sZ0tWcmI1WXk0eGhsN1hKdWV2czdNTkZjSHFpYWY0Y2tQR2lReWNyUWo5NklzdkJRaXVaVW5nUEQ0TS05alkyTk9wTU1wMWYzeWVyWmlDYnN4ckc1WEIzNkgyYzhhT2d5V01BSzNHb0Q1S1hLZW1RWkI1NXV4eTc1eXdtUEV1ZUFWWk9Bc01ETGVtaVRJcklZVDlPcmtPNEhtWXc?oc=5",
-    "source": "4C Offshore",
-    "published": "2026-07-08T11:12:02+00:00",
-    "fetched_at": "2026-07-09T00:17:41.900254+00:00",
-    "country": "VN",
-    "topic": "Offshore Wind",
-    "query_label": "Vietnam offshore wind"
-  },
-  {
-    "id": "f3144f0481221bda",
-    "title": "Indonesia Targets Completion Of New National Energy Plan By September 2026 - megaproject.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFpYdFhndVBfbXpXMGttNlZRMXVhQjNZeUwwb0lYNDFHQjZ0aFF1clhTbW5qZTI2QWRGQkQydHBrdWt4R2poOVFZeno1UlpWZVI4b1M3dDVJMEZSNUlWV2tyQUhuN1R5eTlUWEpQVXo1MWlBdnphNWlmeEhPRWc4ZURQTjdZX19Fbkg1Z0NWN2VBeDJYUkhWYTh0eHM5X3JXT1dfYV9oeE1VQ0NOZEl6TV9hYmg?oc=5",
-    "source": "megaproject.com",
-    "published": "2026-07-08T09:45:06+00:00",
-    "fetched_at": "2026-07-09T00:18:11.156734+00:00",
-    "country": "ID",
-    "topic": "Offshore Wind",
-    "query_label": "Indonesia offshore wind"
-  },
-  {
-    "id": "17c238280099d143",
-    "title": "Visayas grid faces 1st red alert in July - Cebu Daily News",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlR1a3J5ZXoyLXNJa0d6YXBieTFKb1I1bHFOUXRWcmV5U1JlSEUxbjlUVGljalo3NVNXelNHeEJVRkZQSGgxeUhVRGZkbF8td3o5dTRxbzM5N3lKT3NCcmNhZUZGc3J0blMydzFDYmFQb1luTmJBRkxCTkRPSzNrOEhlV241WUFpR0HSAY8BQVVfeXFMUGxsRkhjcGhyaTQ3WEJOa0dIem9zaWtWWmZxdHJudGJPbER3R3JHY2NlMmZJUnc2WTJORTFhZXZDN1A1Ri1NYl9mU1BOVlZ5MzhJb0tjWHhvS2VOVmwtX0FONE1KeVYySUV6aFFmVDcxbnd3TzMwcENFMF9VV1pqQmJNTjROaDBoS0Y2M05kdm8?oc=5",
-    "source": "Cebu Daily News",
-    "published": "2026-07-08T07:33:00+00:00",
-    "fetched_at": "2026-07-09T00:18:08.292281+00:00",
-    "country": "PH",
-    "topic": "Grid State",
-    "query_label": "Philippines grid state of network"
-  },
-  {
-    "id": "cd690cce8f431a06",
-    "title": "NETR to bring in up to RM1.85 trillion in investments, create 310,000 jobs - NST Online",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVRjbHdRMW5tdU5INzlhMmxlY3owaUFSNE9Va240WGhWRmdsdUFvMUNoWUhCM013TlFmbTYwZ1doMkVkcTluRnZlak51czN0OHgzZU5yMjR5YVY4ZTUzdFZVdW9xeHNIYl91eWxISXdIT21MaG1DWWY5WUp3STl0bFVBRWdWeFo5eE41Wl9KeXNwVXB0M0FiNUxsX3ctYzJVUDlXN1lSdm5vMXfSAbABQVVfeXFMTkE0YlAzajh5UXVEcE9qOFJHc1Fxc0lNa1Z5N2ZPdjl5Y3BZcGVYRHNPZmxJSXY4eVNvdjJpX1hINi12OTlNd3BEbVdqTWlRRW1JbXZEQThSUGVsNjQybWd5dWJtSnZiMnJ4ZDZCc19SSzNZekZhMzNUNzQ5c1dmSDZrNEZVRV9oeXhsMkZvWndTTHJBTjEzazMwZVh4RmJTb1UzUG9naDc2eFZzSTVvTzA?oc=5",
-    "source": "NST Online",
-    "published": "2026-07-08T07:00:00+00:00",
-    "fetched_at": "2026-07-24T00:05:48.714253+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "c5e03d60e472c199",
-    "title": "DOE halts landmark offshore wind power auction on geopolitical, infra risks - Manila Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZV9hM09WdVNudUJrWERPcm9UVlRHTnRzSmluOFdZMHBVQTZNa3ZKeU5QcEF0Q2dvaVVNZldWeFBSNlNaMXg0cVkyY0xxQ1d5VDhLdzVVQTNGLTVzOElnWDVkYU15MU5iSjlYOEpXcm9TUHQ3dFhaejRYRk9jMGZTV3FOZUl2dVJPTGdsR3phQnBLUkdhemlQYVNvVjRHTWhqTVN5OWFn?oc=5",
-    "source": "Manila Bulletin",
-    "published": "2026-07-08T07:00:00+00:00",
-    "fetched_at": "2026-07-30T00:04:56.622084+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines energy policy decision"
   }
 ]
