@@ -1,17 +1,17 @@
 {
-  "last_run": "2026-12-13T09:57:42.793730+00:00",
-  "new_articles": 402,
+  "last_run": "2026-12-14T10:37:24.217582+00:00",
+  "new_articles": 414,
   "total_articles": 1500,
   "queries": [
     {
       "query": "Vietnam HVDC",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "query": "Vietnam offshore wind",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Vietnam interconnector",
@@ -106,7 +106,7 @@
     {
       "query": "Indonesia HVDC",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "query": "Indonesia offshore wind",
@@ -156,7 +156,7 @@
     {
       "query": "Thailand energy policy decision",
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     {
       "query": "Thailand grid state of network",
@@ -176,7 +176,7 @@
     {
       "query": "Laos hydropower export",
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     {
       "query": "Cambodia grid",
