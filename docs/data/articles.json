@@ -1,5 +1,16 @@
 [
   {
+    "id": "485afca2f17cc865",
+    "title": "Modernizing the power grid to attract high-tech investment. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmRWM1MyN2NwcUZMWU9tT1ZsVVZieXEtTHVDd1k2ZzVPRm1YT1V1MlBlX1VkbFlJWGx2Q0JvZDU3SlNlN3N3QzdWSTlnTk80MWY2OFJ4dEdZUHZKWG1mUnlTSUtkblllUU42R3U5U08yUlkyQk9rLXdWbDNGdzN1RFRaSjFnTkhGdlE?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-17T04:15:49+00:00",
+    "fetched_at": "2026-12-18T02:01:17.248628+00:00",
+    "country": "VN",
+    "topic": "Grid State",
+    "query_label": "Vietnam grid state of network"
+  },
+  {
     "id": "8f12be981934af2d",
     "title": "Doral Declaration: Consensus on Global Economic Development Priorities - Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT19EN2tVWDFpWmN3eDZ1ekk4akg5YTg2dW9oNmxFWDdBekFFemZDaGt0T1Zyem1BZGR2S3VzUFczRnVUNWFfSEpaNXYtcm94cFN3WjlrOUppZ3hMVGpsdFFRbXdNZTJObmxqNTFtSDU3UkpxdTZ3RWdneGxJVFdTXzVHRXBhSktPR0VtSTFZbjFoRHN3OXFJZjVSQjc?oc=5",
@@ -17,6 +28,17 @@
     "source": "Philstar.com",
     "published": "2026-12-16T16:00:00+00:00",
     "fetched_at": "2026-12-17T03:08:30.154810+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "6812c53ab192d021",
+    "title": "PPA prepares P11 billion PPP for Batangas offshore wind - Philstar.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnFobExPX2VGVmdYaFZndy1YRnZYcUpQWTRXM1h6bkJkVVExRWV1czFyNDV3S0gyMzNuN0xlSGFTd2JKUkpzV2Vwa1NyQmVNWmRFbUpfM3JjcHlVVTJWZ2p2bjBMbFRmMWJiUlBaQS0xZzRBbk1ZSVZWWGQ3UnV4YllTSnhTXzY3YkdZbmwzNkY1SjBOYV84aE5seml0c3ZzVEtkRDRUcw?oc=5",
+    "source": "Philstar.com",
+    "published": "2026-12-16T16:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:29.261321+00:00",
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
@@ -424,6 +446,17 @@
     "source": "NST Online",
     "published": "2026-12-10T10:59:29+00:00",
     "fetched_at": "2026-12-14T10:36:28.348896+00:00",
+    "country": "MY",
+    "topic": "HVDC",
+    "query_label": "Malaysia HVDC"
+  },
+  {
+    "id": "16ce44d168bae3b0",
+    "title": "TNB, China's CET team up to modernise power grid - NST Online",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0k2WHlpX0RaRzJ5STlOenl6cVRGWkxPWG1VOFVFSE1NLTFSN0dzTFNZVjJHWFpwV1JsbGhUbHRiUnhYYnhMcURwV0pPY1d2RlVwdW5hTEJvNUlJMlgzOVNOLWZEVG1EeWhvejBfVFVfZ3RiZmZsa3RleHpkQ1ZRakthTFJtdVNkbmMyMFMwY2JqUi12YjA3dDV0RVA4SlJ5ck5DQkgzRHVsLXF6Rm5MdW1R0gGkAUFVX3lxTFBsZndFZWZiaThUSDBFcDc4VFoxLWFWcEdzZDFjOUFGLWRqZF85TEs4LUlWY1ZMTldqUjUxS3FIeEgwTEdnanVNc0R1R09qTmgteHVWRkQyal9hUnBGTUdqVURNSThyeEFTX21wdHBoZ0w4N3RjemNQV0hoMUItbEJXRGM1OVVYUTVWODF1VkozRmEzNXlobmRoTlN5N3RQYl84cWgx?oc=5",
+    "source": "NST Online",
+    "published": "2026-12-10T10:59:29+00:00",
+    "fetched_at": "2026-12-18T02:01:18.565754+00:00",
     "country": "MY",
     "topic": "HVDC",
     "query_label": "Malaysia HVDC"
@@ -1903,6 +1936,17 @@
     "query_label": "Malaysia NETR roadmap"
   },
   {
+    "id": "cd1d6c25a103d054",
+    "title": "Chinese firm to build offshore wind center - Newswav",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZlVMczNOczhGSTNBbjdyRXM1dldTNEZhSDdwRmRTQ0lVdUVrNk1ZeVQ4ZzRxbFFzT2MtTkhFc0NkQi1kZWJqblV2bmxBbHlLRmlPbzBUeVZHaXp3V19KRmxaUERpQWJoc0NBSWgtTWgxNzAzLWdZZ1ZDSjhtY2lNcVEyWE50N2tKa3hn?oc=5",
+    "source": "Newswav",
+    "published": "2026-11-26T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:29.261577+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
     "id": "a96071a5cbd8948b",
     "title": "Gas Malaysia supplies certified biomethane for Japan BioLNG sale - The Malaysian Reserve",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1lpTVNGRzdraGtsOU9JMEZpSjE5Y3BhYWZ4TGhmS295c0RUZDZsQmlLenQwTDdEZkdKSnZET3BtSVAzbGc3Zks4Z3J1S2lkUzJWYUxzVmdUQk9iSzJEQWxpbnhoU2RVWGJIUDlBUTJFU1NoN0wtbkFUTWxCTzNTel9PVjN6ZDUyZ2VmM1Z4ZTlkR1BpR3pMZjVOMVRUalNZR0JJNUc0TXpvanMx?oc=5",
@@ -3080,6 +3124,28 @@
     "query_label": "Malaysia offshore wind"
   },
   {
+    "id": "adc0a4a4036eeb98",
+    "title": "Shell Brings Deepwater Gas Fields Onstream off Malaysia - Offshore Engineer Magazine",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHBjOGNfWTNUWHRYdHozbXR4bkQtTFhjM0NMQ0pDZG9DZ2toVzZiaUFYSjZYcTlxN1lFLUc1MmRncmt6Mm5JbDFGNlBMVkFHNmFRa3RoRGpvYnJIeEtVQ1V4cURSRHZiZWV2WkRNWVpPaW9sbEc3V3IzdXlHZ2VyMklBM2RrdHpzamJOM3RYakpJb29DNWVTNQ?oc=5",
+    "source": "Offshore Engineer Magazine",
+    "published": "2026-11-17T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:20.176487+00:00",
+    "country": "MY",
+    "topic": "Offshore Wind",
+    "query_label": "Malaysia offshore wind"
+  },
+  {
+    "id": "ad5911a363fe5e8c",
+    "title": "ASEAN takes step towards regional power grid, eyes shared oil reserves - The Straits Times",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmU1MmxYa0RHbWFOUjQtSVozWXoxTXRFZHlhakFsenAydVUxSnZWY0F6WjN4Q1R0VVFpeVdMemtGazg5R1Y0aWJDa3dldUNQU3hpRXhQd0tpaTI5VGo2cnlPM2F4MzFLZmltS0pfcUVnZHlERFpkN1Q5SEc4R0tVTzRwVF81N0dRNnRHWm1UcGhZcGY0Z21wVVVFM3I2ZlBPZ3pVRFN1RDdwTXJsbEVkOA?oc=5",
+    "source": "The Straits Times",
+    "published": "2026-11-17T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:02:00.551319+00:00",
+    "country": "MM",
+    "topic": "Grid State",
+    "query_label": "Myanmar energy"
+  },
+  {
     "id": "98dd0a586ab50ce6",
     "title": "Singapore investors hope for diplomatic help after Indonesia halts $50b electricity export push - news - Mongabay",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEs1SlpLU2FLZmlMcWI2VDdkbHdSTzg3Ym80TEV6ZHM4cmZPYzJuWjRUUWVESEdtbGJROTNLTElnNldpZFZoU2FFODlhWG9xYlpPc3lfV0NJWTEwY0RYVDN1RWY4TG5BYWRwRFNwMGVUUy0yZEx0TVRaXzFHR1J2WFp5VmY1TXZQUHdtWTZXN1duRndHZ2RQdGE3VThuV0FYeENfZ05VLW9PdnNxME5KdVZMYVRzSERxbFU5T0YwNnhId0lCT0JiVNIBzgFBVV95cUxNR0g3YzgzXzE2ZFVkeVBEbFdhaHY4RFY3czBTcTBDQjJyVlRQajlwUVF6QVFzTVd5alBRYURZWEU1Y1o0Um9IT1JxWTBYWHhqUG9MemFTRXBFU1FBSW5ZSHkzbHB0akRDczl6MWFSSEJ3SFVOektLd3hSRnJkZmltay1RUEl0WDVneml6UWVfXy1ISjF3ZUZJcHZmRnpRS0FSd0xIZjJEYTNxZmRlanNKLUcxaXV1ci0tcTV6YTNGeHdLa2NCcVQ0aXJoc1B4QQ?oc=5",
@@ -3922,6 +3988,17 @@
     "source": "The Sun Malaysia",
     "published": "2026-11-05T12:36:13+00:00",
     "fetched_at": "2026-11-06T03:19:44.185270+00:00",
+    "country": "MY",
+    "topic": "Policy",
+    "query_label": "Malaysia NETR roadmap"
+  },
+  {
+    "id": "cea36e26ac614c59",
+    "title": "Malaysia still aims for B30 by 2030 and approves blending facility upgrades - Quantum Commodity Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHA3b0s1dkN4eURuMXZHUEk5SGpvcmd3UFU0eFhoYVhDR0xUUjhES2NqLW41OFlFejdqeWJ4eWVEa3NQZFUxSUl6cGIyUmcybzZ3WVQtcXpSMmFtWHo3aVZwSS0yTzJoOGVFVFRsWS0yTlUyVEFsQXJkNWNtRDFlXzBUNEJfNGRVb1VQU0Q0TV91SllaZF83c1dQYkFYVXkyZFRZMVBEOXVsUU1pektScl9Ua3JlSHl2N0NSemFKdExOUWlYZ1E?oc=5",
+    "source": "Quantum Commodity Intelligence",
+    "published": "2026-11-05T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:23.099824+00:00",
     "country": "MY",
     "topic": "Policy",
     "query_label": "Malaysia NETR roadmap"
@@ -5566,6 +5643,17 @@
     "query_label": "Singapore energy policy"
   },
   {
+    "id": "f313a116ced056f6",
+    "title": "Singapore, Malaysia energy regulators renew MOU for bilateral collaboration - The Business Times",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeDB3bTVqeURoSU03X25sQ2ExRkl5Ym5yS25nbXF5emUxc0RIWkJtV0RUYU91R21JbExqYm1laTY2MHpGMml1a0FoRGhaa2ttc3Y5cHlWbE1yd21qeVc5c1hZaVlxRi1HSnFwS0pkcERNbGRkNjNSbWRDTm00OTE1TzF3eW9Wci1yZzRnVnpkemRiRE04VWJaX1g5YjF1VUg4dmJEd3dyWFlaYWZOaHJHT3JFQW1qcDR4UVZxcTVpcjM?oc=5",
+    "source": "The Business Times",
+    "published": "2026-10-26T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:21.612175+00:00",
+    "country": "MY",
+    "topic": "Interconnector",
+    "query_label": "Malaysia-Singapore interconnector"
+  },
+  {
     "id": "9b66ae30857e8eac",
     "title": "The United States adds helium to its list of critical materials for energy - energynews.pro",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2JnbzlDTGhnLTlJTEJUWnVjUHN4cTBpSTM5WHJkd2V6Sktqa3NsRkhsRDdEMXdtSE9UR2g1M0pWaTdsRk01bjBEa05MdkQ1alNWWms5dk5jY3FhSFZtMVliMjU3S2lQTThacTdHRC0tQ2RyQ3NKel9mOXdCQWZqM2d4cnQ1RFlCQnU4Mno3dVptNWtKb1pOSkE3MlpZQzlOZFE?oc=5",
@@ -5773,6 +5861,17 @@
     "country": "SG",
     "topic": "Policy",
     "query_label": "Singapore energy policy"
+  },
+  {
+    "id": "2ca7c32f3718b433",
+    "title": "Singapore yards chase profit from Europe’s offshore wind push - The Edge Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42WmdkVlVKMUhfek9DTlNZT2lMRThSX1JSdmZfQXFDYVNoR2dqRlh1RW4xRlJHeUhBLU14VV80U1hmQnpyX2tjTmkyOERiWWhY?oc=5",
+    "source": "The Edge Malaysia",
+    "published": "2026-10-25T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:20.176877+00:00",
+    "country": "MY",
+    "topic": "Offshore Wind",
+    "query_label": "Malaysia offshore wind"
   },
   {
     "id": "a7f6a55dd1b55526",
@@ -7115,6 +7214,17 @@
     "country": "PH",
     "topic": "Policy",
     "query_label": "Philippines energy policy decision"
+  },
+  {
+    "id": "b097e48aab4800f9",
+    "title": "Rising LNG costs strengthen the case for Vietnam to prioritize domestic renewables for energy security - Institute for Energy Economics and Financial Analysis (IEEFA)",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjQ3NGtSV0xqbUVIR2VsTkZfRHcxZWZhOHROa2RDcnRtVWg5aEEwdGRRdTROTzhibzBXell1UzBETkdkSzdYNTRTczhnRnJGNjNYU250Nk55dzV3eE00ekRRUGZwSm5Qb2dQTWZvZTJacEtZdkdFTV9rZi02TnVNZlR4OWE4V3dqSTAyUFF3MGhIN1dFc1VNSVBVZU9keE5MODRzbGNNb1Vzc2lFejNwSWVFUzQ?oc=5",
+    "source": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+    "published": "2026-10-14T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:12.862922+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam PDP8 power plan"
   },
   {
     "id": "48039c01446569be",
@@ -9084,6 +9194,17 @@
     "country": "ASEAN",
     "topic": "Policy",
     "query_label": "JETP Southeast Asia"
+  },
+  {
+    "id": "b06f1d2fb7531ad5",
+    "title": "EVN proposes renegotiating electricity purchase prices with 172 renewable power projects - Laodong.vn",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlBuUXpqdG52UFJxX09Md0pNbF9BMlZMVEFhcDRLVDRVMjlRbXVLdW1Hd0x2WFlwNWVucXliaHhvaThjUnJnZTlFT0JlM2o4a2t2ZjdFOGVlYl9tMEZMLVJPaDU5SVZyU2tsRkxsYlRmcXNha3BHZ09YVndQUW5SZzRHbHFYRF9FUkNvRW1xNjRCc2tiN1pjODh2U0NzN0lSdE1KNVV3alZQZXFXNW9iRA?oc=5",
+    "source": "Laodong.vn",
+    "published": "2026-10-04T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:15.908571+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam electricity price reform"
   },
   {
     "id": "27dd11fd44929186",
@@ -13365,6 +13486,17 @@
     "query_label": "Indonesia offshore wind"
   },
   {
+    "id": "1bb328d27a7c6ff6",
+    "title": "TGS Extends Work on Indonesia’s Largest Seismic Acquisition Project - Offshore Engineer Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkdrZW9Oc19OcnhHdE1PeE9TRWh2bmNMNk9la2VSYWphRVpqYkMtWi1WUVJhT0h0V29yWkUxcnJsR0JnVmlRZjAza0V6bUpwNXI5elNJQTMwbC1mdmY2VVJTeXluSnNNSXBLa3Z6dFpQQXFfZ0cxOE04YWlkd1BZNTJLNy1BVmpEajVTbXJVR1h6NGxtamNCYVU2MGJjN2IyQzVqb3VsRjE?oc=5",
+    "source": "Offshore Engineer Magazine",
+    "published": "2026-08-25T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:01:39.273258+00:00",
+    "country": "ID",
+    "topic": "Offshore Wind",
+    "query_label": "Indonesia offshore wind"
+  },
+  {
     "id": "6c86b4692fbacb72",
     "title": "Adjusting power supplies as required - Vietnam Economic Times",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZUdsdk52VWRlc3oyY2YtdDdNQlhoS05fSlJOdXdkWnk5QTI2TU5hVk5aYlRub2VjcVlYUFoxeVBNMWk0d0FrMVk5T1dsM2stTXRCYmVMM3ZSdENTcDJaQmo0cElwS2hBVWlrRS1UM3BSQQ?oc=5",
@@ -16366,137 +16498,5 @@
     "country": "ID",
     "topic": "Interconnector",
     "query_label": "Indonesia interconnection"
-  },
-  {
-    "id": "341448ed96ee0a1c",
-    "title": "The Energy Regulatory Commission (ERC) is seeking public feedback on adjusting the \"residential electricity rate,\" aiming for a maximum of 3 baht per unit for the first 200 units. - วารสารการเงินธนาคาร",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZNFBlclk1Yk1tdHo4YUhrNW1WVy1seU5acGVfTHA3TjRrZXJvRHBOY1NvQWM5dlItcGpTa25rRjJBN09MMERsekhYaXlEcnpINHNsYlpOT00?oc=5",
-    "source": "วารสารการเงินธนาคาร",
-    "published": "2026-07-27T09:55:00+00:00",
-    "fetched_at": "2026-07-29T00:04:01.927806+00:00",
-    "country": "TH",
-    "topic": "Policy",
-    "query_label": "Thailand energy policy decision"
-  },
-  {
-    "id": "ea1c54c778eb3b7d",
-    "title": "Indonesia's Ministry of Energy and Mineral Resources (ESDM) clarified - Shanghai Metals Market",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTTMzNFlBS21ZeEVhZktyXzgyUi1GaHZXekRmYTUwaGFrWHloQmRiZmJyWVVjbndVUVQzZnRSNXNUUXgwdnl3cHZablI3QWdPelk5RFhzZURUaE45VjcxMkVCSEVGRHpQSW9ZRkNDVzlkU1JxeC1WNmJLUDA1enJRRjh3UlFZNmtYeFNsdjZnNTB1WE1TaFJWZXJOdm1fcUZEbmVyZFpsWnlaLUZ1RmtNczlJdDA4N1ZBSVRONmpkLTBzZ25vWmRZZUs0Qy1pbnQ0U196X0prUXBXeE1GaVExb0J2ODNQaHcxWFlSTVR3VXZxUzJuNHc?oc=5",
-    "source": "Shanghai Metals Market",
-    "published": "2026-07-27T07:36:10+00:00",
-    "fetched_at": "2026-07-28T00:07:40.801262+00:00",
-    "country": "ID",
-    "topic": "Policy",
-    "query_label": "Indonesia energy ministry decision"
-  },
-  {
-    "id": "767800c1761d8def",
-    "title": "An evolving and critical industry - The Edge Malaysia",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3ZpYUkzZkR5MFVUZ29idkNLekloOFQxMFpiVmdfNk5iM3dVVkZERDNncEF5WjFDS21vYjlVbTFQcmdsOVd2S1RjN0Nod3d3eFlVWk9GVWNOV2FBX09hYjBlb3JUSkxNbURqUFFubnRuUlc1NVhkemxwcHFrZVE5ZUR3R2lNUQ?oc=5",
-    "source": "The Edge Malaysia",
-    "published": "2026-07-27T07:00:00+00:00",
-    "fetched_at": "2026-08-11T23:50:14.576250+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "2801556c10cc2f75",
-    "title": "DOE chief eyes keeping Semirara coal for domestic use - Inquirer.net",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemdON2tSd2NDdGpfUVBaOTJ0bDlobzVPVkwyQ0hab3FHVlJ6enhEVGFGQmNaazcyeEtQYVVQQ1dvck92a1JOeEwwNTBqZktoWHI4Q29namNZdDhPQzRNSkcxblZjRmFfc1pFQTdhMXVlSkk0WklfYWxUcU1NTjJGUGJZcEpzSzlWSmdSNjN4Zlgwd0JW0gGaAUFVX3lxTE95NnFEY2ZsZ2Z4R3JGWFFqTmFvRURxRnotUDg1TnRYcHJDTVZYQm0yMnVObndFVktuYmJ4aUFrM3c4ZnlyTnhxamloUXI3bmN1anVYVjEyZHJUWXcwS2JpU0hTbUJNUFVHUlNNc0NOUUFNeFdleEtobElxZW9xRXJMLVI4eTI2RGRYa1ROQ0ZkQVdTY1RjcEIxekE?oc=5",
-    "source": "Inquirer.net",
-    "published": "2026-07-27T07:00:00+00:00",
-    "fetched_at": "2026-09-04T00:53:57.872261+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines energy policy decision"
-  },
-  {
-    "id": "33628156ccc7807b",
-    "title": "UK offshore wind site abandoned by BP venture put back up for auction - Upstream Online",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTJMNzlwbTJGYllfUEVjckNCQVE2UFF6ZmtZTUZtcDlvZ0VWVzlsdW05M2FybVd0TDhTVER6LWFvckNLS014d1k0azdRLVl1a0ltSU5iMjY0QW95TUMycE5ZZl9JM1Nac2RwSkJqMHJJRWx6Yl9leXA5RGxlN2YtUm80blRjMEsxMXZxMXdZbGdQYlZPTjdwQll4UE90NmhGb0lfczBrV1F5OWZ5S056dnN4TmNWYTR2U1FpOVdrR29YSEt5bVJIWWxn?oc=5",
-    "source": "Upstream Online",
-    "published": "2026-07-27T07:00:00+00:00",
-    "fetched_at": "2026-11-21T03:52:18.371204+00:00",
-    "country": "MY",
-    "topic": "Offshore Wind",
-    "query_label": "Malaysia offshore wind"
-  },
-  {
-    "id": "f084a398966ff50b",
-    "title": "Malaysia Commits To Regional Nuclear Security Through International Collaboration - BusinessToday Malaysia",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3RyRVB4WUNDb1VmWUVNemtDWVloQVJvVXNOWDBzLU94TzdWNExCcUgxOUF2Z3k3WjdKbGJJZnhlYXlJTGktcWpJMnprY1JKMTQ4Rkt1UmdfVFNVejhWR1doVWI3cThRX1JjSWpzMndUekNQV0VFcno5dVhZRV9ITThUSGc1OFBUTWQyZjV3MmxMQ2NjYVluTXdQdnJUdG1kMVpsYXlvUWs3WTRRTXNtUFZ4UHk4TVhDVHZiaWZVbUo0bGRz?oc=5",
-    "source": "BusinessToday Malaysia",
-    "published": "2026-07-27T05:17:13+00:00",
-    "fetched_at": "2026-07-28T00:07:31.218912+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines energy policy decision"
-  },
-  {
-    "id": "59d9486c918c7bef",
-    "title": "An evolving and critical industry - KLSE Screener",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUxPMkdDWnZRYmM0bXBwSWtSWm0xV3JBMGhuNnNRR1VnTFhYaUx4bUJkWTIxTVBZYnlwb2pMMnVaNkhSOFhXWjRISHkya2g2dy03a2t0c0dyVWlGUHhwNnlCMF90cU85OVUteUJSTGlodnhLay01N1JNTjJ1a0N0M3RYUC1wQnAzdUs0?oc=5",
-    "source": "KLSE Screener",
-    "published": "2026-07-27T00:00:00+00:00",
-    "fetched_at": "2026-07-28T00:07:21.325826+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "df7ce9e9c6650550",
-    "title": "JUST IN: The National Grid Corporation of the Philippines (NGCP) has activated its Overall Command Center to monitor power transmission operations and facilities during the 2026 State of the Nation Address (SONA). System Operations and Operations and - Facebook",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkRlalBXSzdLcU5NeWVWWm5CNEdKZVh6U3hHb1JEWUp6dWZIX1VLLWJLdGt4Yk1hYjlRSXR3Vk9SQ2FIeGZkaTBCV2FFSURhS0l3ZVRGckFpZTdqSFRyeHFfT0hqMWdsVi1YZElxRWE0RWNqbE9abW1oRVFGa2d6LUMxeTNPZV9Kem8yb1FMNWVzSll1SmhMTzk4OUplYzFSZkpkVnZnVldEWUM3MVZDeGVMd3FKSlhYTDF3QjQ0UHh5TlZ4Q0cwZ0RDMTkwM3FB?oc=5",
-    "source": "Facebook",
-    "published": "2026-07-26T07:00:00+00:00",
-    "fetched_at": "2026-11-12T03:43:07.006270+00:00",
-    "country": "PH",
-    "topic": "Grid State",
-    "query_label": "Philippines grid state of network"
-  },
-  {
-    "id": "ad013884c660e4cb",
-    "title": "JUST IN: The National Grid Corporation of the Philippines (NGCP) has activated its Overall Command Center to monitor power transmission operations and facilities during the 2026 State of the Nation Address (SONA). \n\nSystem Operations and Operations and Maintenance teams, along with line crews, engineers, and other technical personnel, remain on standby to immediately respond to any transmission-related incidents.\n\nNGCP will provide public updates on the status of substations and transmission lines every four hours from 8:00 a.m. to 8:00 p.m. today, July 27. | via Elijah Canlas \n\n#SONA2026 #PTV #ParaSaBayan #BagongPilipinas - Facebook",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWZiQjIwMVpzMzN1Ynp6MVU3Q0ZxOTc4MXk1aUU2VGF2dGhiMV90STlRRktoaXhoeU5qY3l2TEpDUWk4OThjOXZzUDdLRXpfNkszNkxTOEVzTTQtbHhWWXVqY2x1WFJLZWpCMWk2Nmw1NktlOXoydnVFeEQ5dWxYVXlhLUlkQ2dwS1NqUzVTRGh2MXc4anRmeWlEcTFNWXRYMFhQTjZQMGwtbzFIaVRJN0otZ1RqWlV4WHA5VHhYSC1VdklsVFpmWGVYR1AzNFU?oc=5",
-    "source": "Facebook",
-    "published": "2026-07-26T07:00:00+00:00",
-    "fetched_at": "2026-12-16T10:09:01.561860+00:00",
-    "country": "PH",
-    "topic": "Grid State",
-    "query_label": "Philippines grid state of network"
-  },
-  {
-    "id": "3724a634cdb86094",
-    "title": "Clock ticking on Malaysia's nuclear future, says industry veteran - NST Online",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRS0yVC1MdWhkcjU1bnhDZmFlMWQtVmFmYWVRYklJVmZuWERTUjV4NzBUZm1GYXhPT3FwLXF4RldnUTVMaFNsTzc5QkhVcDZ3TlAzUjNRWFJLekJUUlptQThOd0FqM3RkVDdla2xMZEJpeGoyaDEzazR4Um9Ub1hGNEp6NS1WVVVDb0pOR2ZPNFZHUkJoQy1DWElfRWtSMC1FSGNwdW5qakNkTFZ4ODF0OQ?oc=5",
-    "source": "NST Online",
-    "published": "2026-07-25T07:00:00+00:00",
-    "fetched_at": "2026-09-21T00:58:00.642855+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia Energy Commission decision"
-  },
-  {
-    "id": "c6f252cc38a65f65",
-    "title": "Promoting sustainable resource use in the Global South - The Manila Times",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONXBrZ2VCdTg1dlFDV0tUVDlkdm9aWUxES19SM0k3QUpoekEtenJWcl8tVEJPbTlUdTZMUmp1NV9VREFQb3o5X3RhNTAwWERrSHh5RjdocWV6RnhHTmVKSXBxOE0zZ2RQeVpWalFnZVB4RXFaSVZ1NUJsME9FMVZwVXNuRk1ScUtha3Qwbk83Vi1ZLW9sX29IVDFsd3Rjc19DNEI0dGVRM3puRExEYUpuQW9iMTVqcWhoajVCQXUxWmNfRUxnTEHSAcsBQVVfeXFMUFVFcjFMcUdOT3RtaUUzYXFKaEpJVXRvbXdhOHphQ2RUd0ZFa29OblFmWTFNTkNpTlZXRFdaX3hBSG9oNGJVd0tVU0Y4QkNHYWgtWnB0ZHFRTjkxUElON0dIV2hmeGhWdzU5ckpORXlJMXBNOTBrcTljZ2JuTmlrVkdQbWJGZ1E1WE8xSzJ1TDRuUkNndEZkYldWbEVjenk3ekhNN0VKdkhLY285MzluVy1SbWhSbG1ZQWFwaUxuMUZSZElOVDRjd2dmU0U?oc=5",
-    "source": "The Manila Times",
-    "published": "2026-07-24T18:35:55+00:00",
-    "fetched_at": "2026-07-28T00:08:05.121315+00:00",
-    "country": "ASEAN",
-    "topic": "Policy",
-    "query_label": "Asia Clean Energy Forum"
-  },
-  {
-    "id": "79ab4ce6785bd56d",
-    "title": "Balancing Renewable Energy Transition With System Reliability - Sarawak Tribune",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnNqMFg0TnVyMVNaQlowbV9BM2FIRC1IZ3ZUeHNydlg5dkhuMnN0RWpfOWk4VHhBUFRVR2tMUm1VeXFvVGtKQ1FKQVlyNzFGTVNQZHljQUJldmdxQWtYZ2JRa3k1aHZacmNRdUtSczBJRlphM0FTXzFINkVrMEozZ2JKendhXzNZVGVTd0p2RlBPamtKOEkwLQ?oc=5",
-    "source": "Sarawak Tribune",
-    "published": "2026-07-24T10:40:55+00:00",
-    "fetched_at": "2026-07-25T00:10:42.616823+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
   }
 ]

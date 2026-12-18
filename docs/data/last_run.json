@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-17T03:09:16.837266+00:00",
-  "new_articles": 402,
+  "last_run": "2026-12-18T02:02:15.977715+00:00",
+  "new_articles": 322,
   "total_articles": 1500,
   "queries": [
     {
@@ -55,8 +55,8 @@
     },
     {
       "query": "Malaysia NETR roadmap",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 20
     },
     {
       "query": "Malaysia Energy Commission decision",
@@ -65,13 +65,13 @@
     },
     {
       "query": "Malaysia grid state of network",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Philippines HVDC",
-      "status": "ok",
-      "count": 0
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Philippines offshore wind",
@@ -85,8 +85,8 @@
     },
     {
       "query": "Philippine Energy Plan",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Philippines energy policy decision",
@@ -105,8 +105,8 @@
     },
     {
       "query": "Indonesia HVDC",
-      "status": "ok",
-      "count": 6
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Indonesia offshore wind",
@@ -135,8 +135,8 @@
     },
     {
       "query": "Indonesia grid state of network",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Thailand grid",
@@ -145,8 +145,8 @@
     },
     {
       "query": "Thailand cross-border power trade",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Thailand Power Development Plan",
@@ -165,8 +165,8 @@
     },
     {
       "query": "Singapore power import",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Singapore energy policy",
@@ -175,8 +175,8 @@
     },
     {
       "query": "Laos hydropower export",
-      "status": "ok",
-      "count": 14
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Cambodia grid",
@@ -195,8 +195,8 @@
     },
     {
       "query": "ASEAN Power Grid",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "ASEAN offshore wind",
