@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-19T01:59:07.778573+00:00",
-  "new_articles": 387,
+  "last_run": "2026-12-20T01:46:59.254730+00:00",
+  "new_articles": 354,
   "total_articles": 1500,
   "queries": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "query": "Vietnam energy policy decision",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Vietnam electricity price reform",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Vietnam grid state of network",
@@ -45,8 +45,8 @@
     },
     {
       "query": "Malaysia offshore wind",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Malaysia-Singapore interconnector",
@@ -156,7 +156,7 @@
     {
       "query": "Thailand energy policy decision",
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     {
       "query": "Thailand grid state of network",
@@ -176,7 +176,7 @@
     {
       "query": "Laos hydropower export",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "query": "Cambodia grid",

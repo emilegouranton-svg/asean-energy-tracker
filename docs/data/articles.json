@@ -1,5 +1,16 @@
 [
   {
+    "id": "98caa39b8aae117d",
+    "title": "Japan promotes offshore wind power through financial support. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDF6N2dfSkxVc1NnVGE1a3pzdlJteVJyV1l4RkxnMDRjdTZoeFhQRlpYUG1OUF9YWXFOdXVhamQwcU5PYTBQZmxtOHZ0X05aQmZTSl9IYlBSSDYxMTFraE54NFJvYXhsWUVpUFNXbkRBRE1KRHhwY2lYdzNiZU5vSmFqYXFsVWZFOEJ1eTE5MFZndGJY?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-19T10:01:22+00:00",
+    "fetched_at": "2026-12-20T01:45:56.488492+00:00",
+    "country": "VN",
+    "topic": "Offshore Wind",
+    "query_label": "Vietnam offshore wind"
+  },
+  {
     "id": "eddfe31340f34ffe",
     "title": "Buhawind, Mapúa, MMSU to build offshore wind workforce - InsiderPH",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OFZ3dFBtVnZnU25DeExKQ1ZxOG13OEY3TFhnRFN3SmF4TzFmUUlONmxQcXVvdmkyNXYyM2UzYjZkRDVpTjZXN2taUzlLUVM1SkthTkdnT1VBT1oyVENmRkdBbjliakZnN2h5bldsUGFQdER0bEJkeUtoYlNhMU0?oc=5",
@@ -31,6 +42,17 @@
     "country": "ASEAN",
     "topic": "Policy",
     "query_label": "ASEAN Centre for Energy report"
+  },
+  {
+    "id": "d7447634aeaf606f",
+    "title": "Where the land ends is where the Philippines’ biggest gamble begins - Explained PH",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3A0YUNfV0VpZjh6cnlpUnVzQThaMXBGSEZCSmg4SDhHOTZFN1hjT1Y5djZhZWpTS19jQkhxdWVRdUQ4NkJ0OG91QUUydHJURTBPTzdYRlRLTjRPdDBIY2ttblZvS0VxT0wwRVV5QWVMLUJCSjN1TUpTLWcwQko2VXhNT3ExZTYyS1ZnZW84WmhDQQ?oc=5",
+    "source": "Explained PH",
+    "published": "2026-12-17T22:08:38+00:00",
+    "fetched_at": "2026-12-20T01:46:14.355853+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
   },
   {
     "id": "485afca2f17cc865",
@@ -1925,6 +1947,17 @@
     "query_label": "Indonesia offshore wind"
   },
   {
+    "id": "4edf3e3a3abfa766",
+    "title": "Global offshore wind: Philippines | Singapore | Global law firm - Norton Rose Fulbright",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUo5TW80QUwxMVpHLUJOZ1FMNTduMzBib3FES0lGN2lmMWNqaFUxcW1XVV9fa0dKM3doaGdZZUEyZ0FzWkptUHJ3WXZlQ0RyVGU1LVk0MFdrQlhGbFdOV3c1Q01yQ0ZJU1k4V1d4YWxZdllpR2cxTk04UmJ2VWNRWGh6U2NJUlMxb0FCaXlvcE1kYUNEeWMtMjlYS0dnLUFWODdCQ3NXbw?oc=5",
+    "source": "Norton Rose Fulbright",
+    "published": "2026-11-26T23:25:20+00:00",
+    "fetched_at": "2026-12-20T01:46:15.721956+00:00",
+    "country": "PH",
+    "topic": "Interconnector",
+    "query_label": "Philippines grid interconnection"
+  },
+  {
     "id": "752e87ef1b3041b8",
     "title": "Egat targets grid stability in new plan - Bangkok Post",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLXc4T3hSNXVxV0x0czJweWxwUkdtYWVPTzk4UDgtNUxteHA3Wk55U2tyREJkMk0tNEVzbUFfNmdFRGFxYkxZMFdrZXc4dUdSSmpBeUlLZDZ3WUo4NTUyZjJyTGotd0otWEpkTkJsdERaY1dWWnhGbnA1eTNKd0p1TDV4S2FoUjJSWndWcEhUdUZRQ2wzbVVv?oc=5",
@@ -2583,6 +2616,17 @@
     "country": "PH",
     "topic": "Grid State",
     "query_label": "Philippines grid state of network"
+  },
+  {
+    "id": "4b078fa4614a110c",
+    "title": "Thai Cabinet backs direct EGAT power sales to 200 MW-plus data centres - jiji press",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hazdOYkpHUllDWWpCWUJJYzJrcHpZdGR3SHplaUR2Wm5XN0IwUUFLM0RDVHBEOVdPeDFfb0UwUmZZN2dKc3k4eE56R0llLUlBSlJHUVNmdmtrN0ZMN0JpdkdhSDFPZHhycC1GR3BR?oc=5",
+    "source": "jiji press",
+    "published": "2026-11-22T08:00:00+00:00",
+    "fetched_at": "2026-12-20T01:46:37.524509+00:00",
+    "country": "TH",
+    "topic": "Grid State",
+    "query_label": "Thailand grid state of network"
   },
   {
     "id": "09d83a7e9dd3ed08",
@@ -3848,6 +3892,28 @@
     "country": "MY",
     "topic": "Grid State",
     "query_label": "Malaysia grid state of network"
+  },
+  {
+    "id": "de0d82dcc9b3a516",
+    "title": "MoIT Strengthens Power Grid Modernization and Energy-Saving Measures for 2027–2028 In Vietnam - SolarQuarter",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmFqMVVBUjJ6MnQwTzBmT3pKeHZteUNCWWpESnNkR1ZGTjlmY1FTQnBFc2NGblBiaXpyWkY1b21haV90VkQ5M1h2UzhfOFpNNldoNUJQRktmQ1dXRk96SVNtUmJMcVZIcmR6ZzNVNGJHMTRXRWdWUGZEME41TkhxSk52V0t2dFp2RmtwM2JUbEpCQ0F1UHBmdTdNOE1uR2E2cWxDTXpSdGtmcGw5aUxld19TUDhiM3ZzbTNQWEhJdVQyX1hIWjcxTUJn?oc=5",
+    "source": "SolarQuarter",
+    "published": "2026-11-10T08:00:00+00:00",
+    "fetched_at": "2026-12-20T01:46:03.430804+00:00",
+    "country": "VN",
+    "topic": "Grid State",
+    "query_label": "Vietnam grid state of network"
+  },
+  {
+    "id": "5d40439583694b7f",
+    "title": "Southeast Asia needs $7.1tn infrastructure investment through 2040, says ADB - Investment Monitor",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUlpQ3NKNlpjbGpfNHdwMFZGeExraUY3RzNEQnA4LTJrbVBNRlUwb3FYRVlsc05BNVZaeHFPT0RLRGZpZlNtVTY4Wl9jUFZKNmNsRHE1czJzZjlxMTZvcXVHeHZlOXRJVElib3pQa2FZZXFqYTlQZkg2cHdlckdpNGI3U3RVTHE5MURScHVyU0Z2TFRZ?oc=5",
+    "source": "Investment Monitor",
+    "published": "2026-11-10T08:00:00+00:00",
+    "fetched_at": "2026-12-20T01:46:54.203117+00:00",
+    "country": "ASEAN",
+    "topic": "Policy",
+    "query_label": "ADB Southeast Asia energy"
   },
   {
     "id": "80202f8d75ea2126",
@@ -5225,6 +5291,17 @@
     "query_label": "Malaysia Energy Commission decision"
   },
   {
+    "id": "f36928221bd874f8",
+    "title": "ASEAN Initiates Energy Sector Cooperation on Sustainable Aviation Fuel through SAF Convergence Forum at AEBF-26 - ASEAN Centre for Energy (ACE)",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLVc0WjVldEpEd0NkLUV6aFVfM2ROOEltYjNqb3ZUQ1dsaWx4THk5bUFjZnY5MV85MlhKYlJvdUEzWDh0bGt1VU1aZkhtZDRkRDJMcEdIdTFFc0xZOWRfUC1QSDlvYllNc0pJMmZIdU5LMENzT0laR29aMW04NlhWMm1FUVh3MW1IR3ZuMkM0R3RITUx3VmE0MzdYc3NxNXVyYk9tRm5oTWdDM01LNU91VmRHR0EwWnhSSkQxX2hvc2pxUTJuelhvSUFDa2NPRVFOSDR2dGI2RW0za0RjZFBaaW8waw?oc=5",
+    "source": "ASEAN Centre for Energy (ACE)",
+    "published": "2026-10-28T04:59:18+00:00",
+    "fetched_at": "2026-12-20T01:46:18.563575+00:00",
+    "country": "PH",
+    "topic": "Policy",
+    "query_label": "Philippines energy policy decision"
+  },
+  {
     "id": "1a1695b43783d429",
     "title": "RED, YELLOW ALERTS. The National Grid Corp. of the Philippines (NGCP) places the Visayas grid under a Red Alert from 5 p.m. to 6 p.m. and Yellow Alert from 2 p.m. to 5 p.m. and 6 p.m. to 8 p.m. on Wednesday (Oct. 28, 2026) due to insufficient power suppl - Facebook",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb2I2emo2akM4SXQtY05tdFY3d3diRy1oeXBOYW1LdWNHN3R0ODR2dlVKeFh5czBFY0pPclF6U19YR3AtLWNScmN1X0RLeDI4YXpPUDRsNVk4SHpUZjhqRXdyMGp6WElBRE81YllEeVlBZk56Yi1wczYzNFp3R2RQRTBkbmsxeHdzbTBOa0tQSnZGQ2V3TXNKeDk0eldZWFZhdGNhMDNzVmx6QXRtdExLOWkxX0ZFNWJSeHk4REpzVnh4VmRQNGNpNWNFRWZRWU5qeDNFQw?oc=5",
@@ -6567,6 +6644,17 @@
     "query_label": "Laos hydropower export"
   },
   {
+    "id": "56247052bb4ce694",
+    "title": "Solar rush: Why Filipino households are turning to the sun - Inquirer.net",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkJjQXhwbG1zLW9pWXc2ZjNmdC1oQndITFk2a2ZCanVndmxpMjRJXzJaWUtDSG1OUEZyZkhvdFpibzA1eFVVSWRGNGlTWmRWdkVPdmo4dFJWeGdRLWZicFhFalR4RDNsUTM5NnBJNzFwQ0lkcWRPS2trQTVoWFFXdDlhelJSSzVMTmVfd3A4S1FwdE90UnZIaS1JWDRXbVXSAaQBQVVfeXFMT0JETzhBYl9qTFc5TEZLX2lwa2stc0YtVWtKQ1hjOHo0TFdfTEo1RVpuOFFQVnE0S1BPZDNlTGdZb3djckFmUlFwdmxTQUFDMEVUellRRElkRWpYdExCRExpdmRxc05XN3lWR1BjUTJsc01DTlB5TTd1LVY1RVliQV8tMkJEcjExRkZybVBLRENtX0JReWRDVW9oajdxZGlPaWQtZ1E?oc=5",
+    "source": "Inquirer.net",
+    "published": "2026-10-20T07:00:00+00:00",
+    "fetched_at": "2026-12-20T01:46:18.563723+00:00",
+    "country": "PH",
+    "topic": "Policy",
+    "query_label": "Philippines energy policy decision"
+  },
+  {
     "id": "3b4c280f03db46a0",
     "title": "SIEW 2026 Brings Together Global Energy Leaders to 'Connect Energy Systems, Power Tomorrow' - The Manila Times",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcXlJbnZRTlNQRGtPMWVKNlBkZFZWOU1lTmFIUUplSC1CU3J6ZFFoN2hJcUZYV0JFUHp0blJmbUF5d3p3bWZiWjhKU3JZT1Z1cWhtczZQRmxYVWllQmNlOVE0WlZOdnBLaGJzWEVMQ1hBbWlUOGt6MGxEeURQYm51TkVCVnJ5cGNjUWlETTJQaVhFUkYyRTNuRmgzLXRmZjlzbU8yRmJ5T0pJM05LWTVZTGtoY3I0QWNGVUpvQmtBbnA0akJZYkhncGppTG85ZmhfYkpxdjZzekNKeW1hS0xWbnJSeWVIdEpPNTBmNGlCWVB4SkhtZmNJ0gH3AUFVX3lxTFBxeUludlFOU1BEa08xZUo2UGRkVlY5TWVOYUhRSmVILUJTcnpkUWg3aElxRlhXQkVQenRuUmZtQXl3endtZmJaOEpTcllPVnVxaG1zNlBGbFhVaWVCY2U5UTRaVk52cEtoYnNYRUxDWEFtaVQ4a3owbER5RFBibnVORUJWcnlwY2NRaURNMlBpWEVSRjJFM25GaDMtdGZmOXNtTzJGYnlPSkkzTktZNVlMa2hjcjRBY0ZVSm9Ca0FucDRqQlliSGdwamlMbzlmaF9iSnF2NnN6Q0p5bWFLTFZuclJ5ZUh0Sk81MGY0aUJZUHhKSG1mY0k?oc=5",
@@ -6796,6 +6884,17 @@
     "country": "PH",
     "topic": "Grid State",
     "query_label": "Philippines grid state of network"
+  },
+  {
+    "id": "73475cd2245465c3",
+    "title": "Introduction: The Evolution of Global Cooperation - World Economic Forum",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3ZWUVhRZmZTbV9ickd4THptNUFJdGQyc2Zsd2tNY3dKdWl0eFpKQlI5SlFhcDdETXpqckk2ZVBzUDZEelpzLTdPLU5jVmpTNE5ZUDJYSXJBdTVUYVM5ZnU4d0tkbllCODRidUlkSzZ3aV85RVE0YXFONDdVV1JLOU1OQ3pHckRsMG8yVGpsdkJBMHVEaHZWYkxGUUZCRXZIYUR5WWFSdlVEV29tTVpjRUdNZ2xjZHNVNGwybW5SS0o?oc=5",
+    "source": "World Economic Forum",
+    "published": "2026-10-16T22:16:45+00:00",
+    "fetched_at": "2026-12-20T01:46:33.596773+00:00",
+    "country": "TH",
+    "topic": "Interconnector",
+    "query_label": "Thailand cross-border power trade"
   },
   {
     "id": "6aa1821deb57bfb3",
@@ -7819,6 +7918,17 @@
     "country": "MM",
     "topic": "Grid State",
     "query_label": "Myanmar energy"
+  },
+  {
+    "id": "a1e46171763da67b",
+    "title": "Malaysia’s strategic edge in the Asean power trade - The Star",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXEyMVNwQVB5Y1dlcllEVncyRkl2U3liSWpXVjRxRzVCVjBKV2Uycmh4QWtIZkR3ejNhd3F3cERaVjZNdndYTXlFT1BDZ01wX09YdVY0ZlhoNUNSaHUtWkdQVUNtd190LXBNX2txR3ZfNWRLb1loV1VLT1MtbVQ1UWUtdTBwV3VjZGJ6ckFWTmZHYmlNeWxnWmpQVjhmZlRyN3h6WnQ0T2pPNHpDcHRv?oc=5",
+    "source": "The Star",
+    "published": "2026-10-10T07:00:00+00:00",
+    "fetched_at": "2026-12-20T01:46:07.417824+00:00",
+    "country": "MY",
+    "topic": "Interconnector",
+    "query_label": "Malaysia-Singapore interconnector"
   },
   {
     "id": "159ad2a2fa6e84d1",
@@ -16388,115 +16498,5 @@
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
-  },
-  {
-    "id": "5161c8754e5f2b79",
-    "title": "Pax Silica will not affect energy supply in Luzon grid, DOE says - ABS-CBN",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFkwRm94TjNGMVQ0bU5ReUtTcUhQRS1HMjR5NzBBZTUxRy00emV4X3hlVGl1YV9JU1FBLTJDdV9nWHV2akdOZFg1YXZEdlVWcVNhSEdmZ3RIYk4wZVktQzlteVI3cURXN21HM1VBS3RfT2VTbk5wT1lDSW9GX2ttTjZNOGZGSU1rR1EwYUlkR2hUdzFaMWN0WFVNSDJZZ1dzTVhORmZqdzU1dUpaWkd1eTFLS2dfVnc?oc=5",
-    "source": "ABS-CBN",
-    "published": "2026-07-30T06:24:24+00:00",
-    "fetched_at": "2026-08-02T00:03:04.583566+00:00",
-    "country": "PH",
-    "topic": "Policy",
-    "query_label": "Philippines energy policy decision"
-  },
-  {
-    "id": "dd43af04b27cea30",
-    "title": "Hydrogen paves way for zero-emission industrial future - Vietnam+ (VietnamPlus)",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFBaVHYyVGZqV1hkTE45Q3FKWVdyYS16N3JWNnBPTkFYYXZwbl9zNWtmSWdMQlRjMUFQY2lFOTI2S043c0dSSmFSUlUxbjJOZ05pOFpyYk5sbVpoa0wyLUxoOG1rRTVGUkdvczdhNEY3UU5IN2pKYVF6WXFCZ0pvYlJMdzJlc1RSdjZELTFHenZXdFBTbGl4cEFSQQ?oc=5",
-    "source": "Vietnam+ (VietnamPlus)",
-    "published": "2026-07-30T03:23:39+00:00",
-    "fetched_at": "2026-07-31T00:09:26.107281+00:00",
-    "country": "VN",
-    "topic": "Offshore Wind",
-    "query_label": "Vietnam offshore wind"
-  },
-  {
-    "id": "6ebd86c97f51a811",
-    "title": "Transmission Substation Market Size, Share | Growth [2034] - Fortune Business Insights",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkFMOFlDYkNNOWFUM3g2aTdnbmstWHVmcFVnanpNb0NWZThyQzdRbktxUnphMUJ6LU5mYU5JVTQ5RzBNV0JXTzZfUXFKVFZ0RXRERVZtRFpJMXU0QVNtTWR2cHktZFdycW5iMDVKVk45aUZUT3ZWY1hBX2drMWtGOVRQdw?oc=5",
-    "source": "Fortune Business Insights",
-    "published": "2026-07-30T01:05:32+00:00",
-    "fetched_at": "2026-08-03T00:04:02.680896+00:00",
-    "country": "VN",
-    "topic": "Grid State",
-    "query_label": "Vietnam grid state of network"
-  },
-  {
-    "id": "62d74481ff3537ec",
-    "title": "Philippines resets offshore wind auction timeline - reNEWS",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzQ1NVFsNUZTeUk3bjFMSDd4MnFNdkZ5VUxmLUQ0eUp6YzdyV3NmTXFGV3ZpTnJ0RGZ3cC1tSzdjQ0s0c1JUb1ZHcFFnd1pYSkNneURnUzNBYVU4amplU1ZfUHE5YlZKOUtiY2VVTzRsTVcweGNLcVlRclZZUFNVVmRaYkt6dGttbWRfRkl3?oc=5",
-    "source": "reNEWS",
-    "published": "2026-07-29T14:17:08+00:00",
-    "fetched_at": "2026-07-30T00:04:52.133126+00:00",
-    "country": "PH",
-    "topic": "Offshore Wind",
-    "query_label": "Philippines offshore wind"
-  },
-  {
-    "id": "9fe6a4b2439c3547",
-    "title": "Supporting a Just and Inclusive Energy Transition: Community Engagement and Benefit Sharing for Renewable Energy Projects in ASEAN - ASEAN Centre for Energy (ACE)",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUWRIVWhBNHlxMVc4XzNBc3o0NTdwMVE4X004RFdNRXFkbWMzRWF1Tms0QjZFeHFuNnd3N18yT0tIOERDa2ZZcGRLVDlibWJVTzEyaF9BU2haY3FzT2ZPNHlRNjMwMzFXYU9sMEx6M1ptVERkWWt6VzRnNk9MZ2FTVzhGNVpROTJCYnc2Rm03RGJYZDQ5OFRrWllwMXNiSkNGWnFlMzdyRHIzNjlXYjQ4czlwRDg0ZDMtZERvZk1ZbkwzUnQwdG5UWmVmSnlGeDRnVlVEamxlMUtMaUxmM0VRTl9McVBhVkc0NkZpTGNyaFI1VWx4bnMxLVRn?oc=5",
-    "source": "ASEAN Centre for Energy (ACE)",
-    "published": "2026-07-29T11:41:20+00:00",
-    "fetched_at": "2026-12-19T01:58:58.588888+00:00",
-    "country": "ASEAN",
-    "topic": "Policy",
-    "query_label": "ASEAN Centre for Energy report"
-  },
-  {
-    "id": "8cb0ec6b9506a72e",
-    "title": "AI is transforming climate-risk management across Malaysia's industries - BIMB - TNGlobal",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHBYU0Q3THZRZV9tdDk1OHVHVXJ0U0VhNzJ2c3ZYbjF5aGduNjFUVS1HMHFEQ3h5SXNPWFdtT0dZV3hWMDkyNHBUN0E0alEwdWJLakEyZWQ1X09PZGtTYjBlaVBaNVFqMGlSTVBpTlZuM0hONkNZQnpfTHZ2VjZCSEk4NUNhWE9FVE1IdDNmTEdRY0ZEdTdIZWtzSGMzWHlnUHhtLS1xNmxRZkxTRjNBMw?oc=5",
-    "source": "TNGlobal",
-    "published": "2026-07-29T11:13:27+00:00",
-    "fetched_at": "2026-07-30T00:04:46.310491+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "8aee0f8905b2f3cd",
-    "title": "Energy transition to transform power security, living costs and future jobs - The Vibes",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDVfSGVzWmNEN0hXUUxLaUNyT3BmVDdPX0VLb081UFRQNkZxY1B0WG5LUTFidk5vS1NQY014Ry1FMFY0eVZrRTY5WFlIVldZNC1XSG9tdmRqWlZuOTVWSFduMnRzR3JNX20ybW9yZk1zc3hpaXhqYjluMjIwNGlQQzRfbG9IN2ZlVjdxTk41WmhLQU9iT09mR0haRjJDeVYwb04tTFNMQnJzZUI2M05JWWJxbEJFTk40bnBRMA?oc=5",
-    "source": "The Vibes",
-    "published": "2026-07-29T09:48:00+00:00",
-    "fetched_at": "2026-07-30T00:04:46.310347+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "0bcfbde396fbd838",
-    "title": "Energy transition to transform power security, living costs and future jobs - The Vibes",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbTJmaXQzaXdqekRIUjRucWNzZkpQTWpSS1hQd0tGY0d6WnEtNWRub25adjZXOF9waldOMUcyYW8tYUpSbVNqX2VBdS1NN2NvUjRTemVPeUNlb0RfSDR1ZVRBYm12MmNFd0QtblJIT3cwT015QVU0U0FxbnIxcWVKdVlMcncxYzM1OXAwMWxSUnRqaVh6eFZFWTJXeGZrLWM0WmI2cGFFMEFSWl9XaVdIY1hYdGdzTkZodzJUV1RPWTBpRU5QelBXZlpB?oc=5",
-    "source": "The Vibes",
-    "published": "2026-07-29T09:48:00+00:00",
-    "fetched_at": "2026-07-31T00:09:38.792460+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "d0c59a7a0b5afce8",
-    "title": "4 Reasons Why Renewable Energy in Brunei Reduces Poverty - The Borgen Project",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1aEVBRkdVb2hBUVpnVmNMLXkxalZhSmM2Z05PZ1hKSGswVm5jRnhlMEdMcVF0RnVmWDFOQy1VeE5kQTJESnBya3VTLTRXQ3B6QmR2aWo4UjRXbGFsdzBMQ0hSYw?oc=5",
-    "source": "The Borgen Project",
-    "published": "2026-07-29T08:30:11+00:00",
-    "fetched_at": "2026-07-30T00:05:24.146768+00:00",
-    "country": "BN",
-    "topic": "Policy",
-    "query_label": "Brunei energy transition"
-  },
-  {
-    "id": "a8cd856c7bab65f4",
-    "title": "This changes things: New government rules that might impact your daily life in Malaysia - Yahoo",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVF5XzZ1WTZMMXZaS1ZVNXhzcXBzdFNVeFhrUnNTUlZxX3pzb0JDSldKd1laQ0ZSWG0xT3gtR0RNWEFqekp2T2tCTVZYVVdXZW5CbTd0QThQRDlDRmxOSEFMZFZqSm8xeGt5QTRqMVBjTDZxb3ppS3FrM3hMQmdSbnVkeHpMRUF1QjdIVA?oc=5",
-    "source": "Yahoo",
-    "published": "2026-07-29T07:00:00+00:00",
-    "fetched_at": "2026-09-03T01:02:36.120391+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia Energy Commission decision"
   }
 ]
