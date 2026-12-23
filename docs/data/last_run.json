@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-22T03:46:14.293025+00:00",
-  "new_articles": 377,
+  "last_run": "2026-12-23T03:14:08.317257+00:00",
+  "new_articles": 358,
   "total_articles": 1500,
   "queries": [
     {
       "query": "Vietnam HVDC",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "query": "Vietnam offshore wind",
@@ -40,13 +40,13 @@
     },
     {
       "query": "Malaysia HVDC",
-      "status": "ok",
-      "count": 3
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Malaysia offshore wind",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Malaysia-Singapore interconnector",
@@ -106,7 +106,7 @@
     {
       "query": "Indonesia HVDC",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "query": "Indonesia offshore wind",
@@ -185,8 +185,8 @@
     },
     {
       "query": "Myanmar energy",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 20
     },
     {
       "query": "Brunei energy transition",
