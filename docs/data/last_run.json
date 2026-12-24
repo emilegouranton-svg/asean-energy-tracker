@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-23T03:14:08.317257+00:00",
-  "new_articles": 358,
+  "last_run": "2026-12-24T03:07:05.669085+00:00",
+  "new_articles": 363,
   "total_articles": 1500,
   "queries": [
     {
       "query": "Vietnam HVDC",
-      "status": "ok",
-      "count": 9
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Vietnam offshore wind",
@@ -35,18 +35,18 @@
     },
     {
       "query": "Vietnam grid state of network",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "Malaysia HVDC",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 2
     },
     {
       "query": "Malaysia offshore wind",
-      "status": "empty_or_bad",
-      "detail": "<unknown>:2:252: not well-formed (invalid token)"
+      "status": "ok",
+      "count": 20
     },
     {
       "query": "Malaysia-Singapore interconnector",
@@ -161,7 +161,7 @@
     {
       "query": "Thailand grid state of network",
       "status": "ok",
-      "count": 20
+      "count": 19
     },
     {
       "query": "Singapore power import",
@@ -176,7 +176,7 @@
     {
       "query": "Laos hydropower export",
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     {
       "query": "Cambodia grid",
@@ -220,8 +220,8 @@
     },
     {
       "query": "ADB Southeast Asia energy",
-      "status": "ok",
-      "count": 20
+      "status": "empty_or_bad",
+      "detail": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "query": "JETP Southeast Asia",
