@@ -1,5 +1,16 @@
 [
   {
+    "id": "679ed4fb94139af0",
+    "title": "ESCAP sees China as potential route for Central Asia-Mekong green power link (Exclusive) - Trend News Agency",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5maUdhdHhvUzJoT0ExRWp3MG1ka1FsQnZaMFJnWF9EY1JISUxDSVdkRlpxbUp5c0xvNUFLcE1scm80M3JpZ2lsZVl6cWZkYnNs?oc=5",
+    "source": "Trend News Agency",
+    "published": "2026-12-26T07:32:30+00:00",
+    "fetched_at": "2026-12-27T02:24:09.428114+00:00",
+    "country": "ASEAN",
+    "topic": "Interconnector",
+    "query_label": "Mekong power trade"
+  },
+  {
     "id": "9155b48cfccfbff7",
     "title": "PetroEnergy unit signs MoU with Japan’s Taisei Corporation for Northern Luzon offshore wind project - PropNewsTime",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlB2MVhSZDJSZFNGbk1TZWRCSGRPN2ZaT0JDcmFWbGJmbFdYbGtrVG9RbFhJX2ZHWGswMlM0cnVKZ2lwdVNUbHN5LTJLMnY1aEdCVkhhbXVsaC1Xb1dYeThjNlNCVlk2UjZhc2w0bTl5ODhZRXdOdXFXbFRtWVNGaU41MHBsdTk2OEdXblA5dnU3TjFHV2dfTlNMV3VpUE44UTItcHJKQjY0YzQyRFFQVkppOXVGWXlZMm1aQmFLalZoYzFQWDRyZGcyWENLbXdVT1lNVkF4NWpzeEJoOUdrbVNlam5RZw?oc=5",
@@ -5597,6 +5608,17 @@
     "country": "PH",
     "topic": "Policy",
     "query_label": "Philippines energy policy decision"
+  },
+  {
+    "id": "adae845aa0a979b2",
+    "title": "EVN announces to cut average retail electricity price by 2 percent - SGGP English Edition",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzdUUTRYRjRGdFNMQUU2b0tYM0VUa3c2RjV1TmRicXQ4ZlhqRHpkbkY0OTNOdFJoa1YxaDRUNmxoYWtGeHFwdVB0UWlHRkpEekpBQUxTWkVNakJzN3BrUTJkNVExOTFuWDM1SlNDeWFUTHRCTDNkeFFkaVJFTjZxQmp6VVpvVmtmbUpJMGpfZkZHTU5pRU5xNUlwanFFNkJacTNHdWNodjM?oc=5",
+    "source": "SGGP English Edition",
+    "published": "2026-10-31T07:00:00+00:00",
+    "fetched_at": "2026-12-27T02:23:14.410991+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam electricity price reform"
   },
   {
     "id": "3bd391542b12ddfd",
@@ -11253,6 +11275,17 @@
     "query_label": "Vietnam offshore wind"
   },
   {
+    "id": "f6b02eafa6b480db",
+    "title": "Philippines Advances 17.8 GW of Power Projects Through Grid Impact Review - briefasia.com",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0dmOEhRaFhyRUVmM0lEN29YT1Y2RElPTGRWckZZZlpnYTUxbjZpanE5d0lBQ3Myc3d6MnFPVVNMenJhaUFkU015NDhYT1Vfam53T1NIMnNaMk8zekZCYUNXWHNSMzR2bHVOQV9Lc1BXNTdweHdKU3BldHpZZFNHUkVZSHdIdEFnMGlFd0xiT09BOEFORi1IQVJTY2dJbGc?oc=5",
+    "source": "briefasia.com",
+    "published": "2026-09-28T10:34:26+00:00",
+    "fetched_at": "2026-12-27T02:23:27.979944+00:00",
+    "country": "PH",
+    "topic": "Interconnector",
+    "query_label": "Philippines grid interconnection"
+  },
+  {
     "id": "cd2737741bc85cf6",
     "title": "Hanoi commences national-level electrical science and technology project. - Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUG1RcW5MREFEcWFjWFFmVUk0SG1zV1QtRUlPbHpLRGZ6Qzl6VHVvWkU0WEhCTjdrYm9rMjZ2MS02SjYxTWpWUW9DelJVMzF1OHhpbk5OOGpqOUZ1Ym5qaXkybzRfdHU2R1BsUGxRNjNmczZLX0RxZGZxSHZpWUlQcmZwckEwczEtQy1rRUxn?oc=5",
@@ -16465,38 +16498,5 @@
     "country": "PH",
     "topic": "Interconnector",
     "query_label": "Philippines grid interconnection"
-  },
-  {
-    "id": "7e119f71c41bab9f",
-    "title": "Taipei - Ministry of Foreign Affairs Malaysia",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEdyblprMGZVZTlBOTZGaEVMQnd1SDZ5WHRzUFBGRG5raDJwbUV6S0JkeFlqdHBNdHZhOTBOc0x0cVdJSmp6cGQyeS05em5XRVQ0Tm9hTXN4enRiRnZTem9SV01nSGd3MWtYd0o2MHhfN180NDVxeG12MWgwVmpHWk5fWHVybFk?oc=5",
-    "source": "Ministry of Foreign Affairs Malaysia",
-    "published": "2026-08-09T02:43:20+00:00",
-    "fetched_at": "2026-12-07T04:07:43.962833+00:00",
-    "country": "MY",
-    "topic": "Offshore Wind",
-    "query_label": "Malaysia offshore wind"
-  },
-  {
-    "id": "5a3296c44f12c251",
-    "title": "Taipei - Ministry of Foreign Affairs Malaysia",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDZJS29NZUR6dUZ3eHdnVWhaRjJWUUkxbkFFLWE2WTV0b2NCNW1SMVBLMS1WRVdBeHBuWDBPXy1nOHFGNlRQSFRpb2FOZGhHX1hHbUlTTG5VT1R5ZjN4bm9QS2h3VHBSMTFpZm1sZThPUGFFcDBmbzh3Ql9XSGFDbUo5cjJLdkcxQjZNUy00cE9nbXdfVEllMlo0OEg4UQ?oc=5",
-    "source": "Ministry of Foreign Affairs Malaysia",
-    "published": "2026-08-08T20:55:27+00:00",
-    "fetched_at": "2026-11-29T03:36:37.425215+00:00",
-    "country": "MY",
-    "topic": "Offshore Wind",
-    "query_label": "Malaysia offshore wind"
-  },
-  {
-    "id": "9309db71253d34af",
-    "title": "EOLOS Partners with Enviros to Support Offshore Wind Metocean Campaigns in Vietnam - Trending Now Sustainable Construction",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOXJDMzNzUmlLd3M2aW0tSWV6WGptUkczSTlkQWZSUkRTVGlFZ2xkc2NsWFhfc3FtUVNueVI0UTB3Ny0tMkdxa0xVdXpJN1RXNlMzVlNJc2N5dlNNQTB1VWtjWlA0M05leVdvWW50YU4zVHNFYlkyTDBfQ3NJUW14LVUzTWlFelh0TklfWUwzWklUYlBVaHJSQTBKYndlbTZlLV9TMDk2ckZZMFJTSXpVcWdHUWNzdndQSW9DSFZXMm9KdGRkTDdpcTNQQ1BjYzlsYllZZW00VXM?oc=5",
-    "source": "Trending Now Sustainable Construction",
-    "published": "2026-08-08T09:09:05+00:00",
-    "fetched_at": "2026-08-12T23:50:09.052072+00:00",
-    "country": "VN",
-    "topic": "Offshore Wind",
-    "query_label": "Vietnam offshore wind"
   }
 ]
