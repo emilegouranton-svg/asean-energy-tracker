@@ -1,5 +1,27 @@
 [
   {
+    "id": "97337aa8c792f897",
+    "title": "Marcos Jr. admin pushes faster offshore wind development to boost energy security, attract investments - Philippine Information Agency",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY1djOGgteDZDTkNtZno1X2NiZUNzS3lMdjhYYzRJbjJMMS1qTm9CNDNObllUZU9kdTY5NkRJVmtKNl9zQXoxWE1XUjU5VlQ4X3hBSDhvSUpOZmlHcEF5VVItN1ZJS1ozVTJXX1Ntdno5ckg4RTBxY1N6dkx4cU5XSDR2RXM4UjJVeFFBR3BfZGhCZnVCaEY0U0VuNHloenJnTlctdGZGaGd4OFhuRWhSdlhpYWFWMFBxT2VUT3oyUUF0U28?oc=5",
+    "source": "Philippine Information Agency",
+    "published": "2026-12-30T19:52:46+00:00",
+    "fetched_at": "2026-12-31T03:32:43.136662+00:00",
+    "country": "PH",
+    "topic": "Offshore Wind",
+    "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "f4d8c566bfca9d56",
+    "title": "The Institute for Strategic and Policy Research in Industry and Trade outlines its tasks for 2027. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXhEbE9ZLVF0RklwUUVIOFRJTE5nUXBIOXZGMkp6aEhsOFVsamlCZmh3NU14TVMtRFRkeHRKOG1Ga2tpd2lkNDlQQ2tOOFZBU1F1RkVlMC1NVDhlSVBHc0NGd1ZRMmtuQUhLWFJRbmlGZmxUc0Vtelpvd1V2dzcxUGxXR09rZXJvRXViV1E5Y1p1THFEc1VxRXRXMTMtY01vR2g1aHkzOA?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-30T08:53:11+00:00",
+    "fetched_at": "2026-12-31T03:32:29.323823+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam energy policy decision"
+  },
+  {
     "id": "cf6ef2d579dc7302",
     "title": "Malaysia’s Nuclear Energy Programme: 2027 Outlook - Nuclear Business Platform",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2dEc0FKQnNOaFAwbmJlZTBncl9hSUVMTmtjUEhpV2lYQVlUVjI0UmVyWU1oaHljMnp4dVU2Y3I4d1ZNU2FzM2tzZ1ZwS0ZCVkN1cGhHTHY0c0tBNTA3ZUpDa1JiUU5HZUNPTTVLTENiYjNKc185VWdvbG5tS2p3bWFPbnVxOW5IMkF0enk2NU0zajk1UEtGcHNCS2k?oc=5",
@@ -9,6 +31,17 @@
     "country": "MY",
     "topic": "Policy",
     "query_label": "Malaysia Energy Commission decision"
+  },
+  {
+    "id": "fd3a59ec54d3281a",
+    "title": "GITA expires, LSS6 decision pending: Investors left to bear the risk - The Malaysian Reserve",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlVEUjl2b0EtUFFfZ0N0aVpsRW1wMExLYmF0SnpGSmpwajBEN2w5YmpVM19FdHhNOGRLbU9Ddkd1eDdPUThyakpxbkJrdmMwZDNwanhDZUxaU19tYm1XVVpWVzNjWTFYNFUyN1ZZMU9TTzE0V2lGdE9yczFTdDgwRUQ3dDc4eS1BNGRROE5hZWlESjh3SW9tZjdYOHBZal9qUGFrbzhRVkY0cXVaaU9r?oc=5",
+    "source": "The Malaysian Reserve",
+    "published": "2026-12-29T06:00:08+00:00",
+    "fetched_at": "2026-12-31T03:32:37.594736+00:00",
+    "country": "MY",
+    "topic": "Policy",
+    "query_label": "Malaysia NETR roadmap"
   },
   {
     "id": "a8cbbc1d24ceed94",
@@ -31,6 +64,17 @@
     "country": "PH",
     "topic": "Offshore Wind",
     "query_label": "Philippines offshore wind"
+  },
+  {
+    "id": "b26f56a1aa881154",
+    "title": "Vietnam’s offshore wind sector needs bankable projects to attract global capital - Báo VietNamNet",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM250Y2FJUEtTVUV4b3d5OTVqcEN5a21qMmpzYjhjdTBhS3c1SEgybTZKcHlMYVgtakZjbkRCZldRLXpmcUd4UmRWVGRTRW9MbTN4bVA3N180VFlZTzg1XzNYQ0FSemx3NUdGelBaMWdqb1BvWENjVURHSnkxMTQ4Ykt5Z3UzOGJPREZlaWFQYzYyWEpIeDMyRTdMUUdCR3NBcnV3MUdzamtET1F5YzEzQkFNdTA4TzNqSmc?oc=5",
+    "source": "Báo VietNamNet",
+    "published": "2026-12-28T05:10:00+00:00",
+    "fetched_at": "2026-12-31T03:32:25.034301+00:00",
+    "country": "VN",
+    "topic": "Offshore Wind",
+    "query_label": "Vietnam offshore wind"
   },
   {
     "id": "b322548d3ebb22d1",
@@ -614,6 +658,17 @@
     "country": "ASEAN",
     "topic": "Interconnector",
     "query_label": "Mekong power trade"
+  },
+  {
+    "id": "83b71074fdf50a26",
+    "title": "Vietnam’s Ministry of Industry and Trade to support Global Energy Exhibition & Congress Vietnam in 2027 - Gadsden Times",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaFRVRzZaeTRuXzRHM1IyeklybERreXN0aWVZVmgxemkwT2k2WjNycm1VYm9RM1NWQjFsWGcxa3NQZjZqdjRKNDlaRkRpUURDZ2ZNdm5FSFo3cDlZVjJOYmxmNVBtTnVtZEVCU2Nxck9mV3lqalBRMm5aWXlNTjVJRkV5dUNYcU1iUjVLTFZYNlBGNDdsbGJuamc0aUZDNXFLUEYzeUpXRmlsWWRCVnc0X0RXQmJ3Mi1qLWZtTlBVSG5KZU1fMU0tYmNHX1FiVFBOMS1hdjZxYXBRTFBsWVBPRDN5OUxodUVUTmNTT2NR?oc=5",
+    "source": "Gadsden Times",
+    "published": "2026-12-21T08:00:00+00:00",
+    "fetched_at": "2026-12-31T03:32:29.323750+00:00",
+    "country": "VN",
+    "topic": "Policy",
+    "query_label": "Vietnam energy policy decision"
   },
   {
     "id": "5bd6878fcfffb47c",
@@ -16443,60 +16498,5 @@
     "country": "VN",
     "topic": "Interconnector",
     "query_label": "Vietnam interconnector"
-  },
-  {
-    "id": "9ae87bda6209d540",
-    "title": "Energy experts demand rational pricing, private participation - Daily Observer",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SNzhtR0ZzTmdxRUgzNW1wUktSVEhxMTFBU2RaMFJQd0l4eGotSHJCTlBWcS1zdXhYbVlhQ3UxT2RQb20xOTFBQ053?oc=5",
-    "source": "Daily Observer",
-    "published": "2026-08-11T14:00:12+00:00",
-    "fetched_at": "2026-08-11T23:50:16.217224+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia Energy Commission decision"
-  },
-  {
-    "id": "2d444909ce8d2f3e",
-    "title": "Offshore wind power drives Vietnam’s maritime ambitions - VOV World",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVNRX2tQTW9WS0RMY0I5UkJEMC14WXI5MWZRNEtCOWt2QzhsZnF4eWpnMWZ0LWdmYUdiQWMtWVVEZTV1R2cxbEU3VWpSdjZBeE1yUGhYenNrQkMyZ0lEazA2SW42UnN0UjdiVmZxaGNJT1laa0NIRDZqQXY1czFuRGZlWEloNHBxeldHZXZjelJicDhTeE1HRDNiNA?oc=5",
-    "source": "VOV World",
-    "published": "2026-08-11T10:09:00+00:00",
-    "fetched_at": "2026-08-11T23:50:01.856834+00:00",
-    "country": "VN",
-    "topic": "Offshore Wind",
-    "query_label": "Vietnam offshore wind"
-  },
-  {
-    "id": "7f42ee1ed326b4d8",
-    "title": "ASEAN Energy Statistical Yearbook 2026 - ASEAN Centre for Energy",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJ0bzJGNXRpMHVvU2FfbU9EX19TLTdqeDktY3JjVnU3Q0VyQUZpdXpfQmF6amhXSzZSOENWZjRncU9MazNHV0pPUmRhci1fLU9IaDNGMUpWWDNfWnVId0pHN0hRTzl1YXI4MjlqT0tnRnV1UjRqbDVmaGZOSFF2MQ?oc=5",
-    "source": "ASEAN Centre for Energy",
-    "published": "2026-08-11T09:55:14+00:00",
-    "fetched_at": "2026-08-11T23:50:56.512161+00:00",
-    "country": "ASEAN",
-    "topic": "Policy",
-    "query_label": "ASEAN Centre for Energy report"
-  },
-  {
-    "id": "062d81ffa88763aa",
-    "title": "Malaysia unveils RM4.3 billion renewable energy pipeline as ISES 2026 opens - The Vibes",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDVCVFE0WXAzYVhWUmRNcWt5MEh2cU90ckY0cFJSMVBwb0h2bmM1UkJOaW9VT0E5cGlYc0pFeDFCM2Y2RjVUWnI3Z0FaN21BTDFYRFc3VzhEYTNPODVZZHVkY0xsSGdDVnJtZ0Y0aVgzZVY0dzJYY2laTGhVWE5kTFc2dllrQ3VZUkFtUk9Sc0ozQ2hPMzBNNHJhXzI1NXozV0dRMGQxdUsyRkMtSGQ1T0MzTFZ6b2d2UHNINk13?oc=5",
-    "source": "The Vibes",
-    "published": "2026-08-11T07:00:00+00:00",
-    "fetched_at": "2026-08-30T01:11:41.790057+00:00",
-    "country": "MY",
-    "topic": "Policy",
-    "query_label": "Malaysia NETR roadmap"
-  },
-  {
-    "id": "e8995765e188bced",
-    "title": "ASEAN Power Grid Shifts Towards Implementation - Sarawak Tribune",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEhsZTM0dV9JMDdfbk82bjJxTF9TbUVfbVJGYzhWWVZsX2ppNDR4UzVoMWIzdHZzNndLVkRsbHRMMWREeGtsOEJ4N0tZdFZxZ201VTlMTlQ5ckVYUEg2LVdXdjZXckZQOUVsOE1XQ2ZJS24ya20wWjBpWVBWNjdwWW9wU3A?oc=5",
-    "source": "Sarawak Tribune",
-    "published": "2026-08-11T07:00:00+00:00",
-    "fetched_at": "2026-09-13T00:47:34.005014+00:00",
-    "country": "ASEAN",
-    "topic": "Interconnector",
-    "query_label": "Mekong power trade"
   }
 ]
